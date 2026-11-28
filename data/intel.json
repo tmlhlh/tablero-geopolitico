@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T08:49:20.997871+00:00",
+  "updated_at": "2026-11-28T17:20:08.885943+00:00",
   "market": {
     "brent_usd": 90.84,
     "brent_chg": 0.0
@@ -15,16 +15,16 @@
   },
   "events": [
     {
+      "timestamp": "28 NOV 2026 · 12:56 UTC",
+      "headline": "NORSE ATLANTIC ENDS FLIGHTS: HOW IRAN WAR CONTINUES TO BATTER AVIATION",
+      "detail": "The Norwegian budget carrier is the latest airline to fold under fuel costs driven by the Strait of Hormuz crisis.",
+      "severity": "INFO"
+    },
+    {
       "timestamp": "28 NOV 2026 · 00:33 UTC",
       "headline": "US STRIKES ALLEGED IRAN BLOCKADE RUNNER (VIDEO)",
       "detail": "The US military has released footage of a strike on a bulk carrier accused of breaching the naval blockade of Iranian ports Read Full Article at RT.com",
       "severity": "CRÍTICO"
-    },
-    {
-      "timestamp": "27 NOV 2026 · 23:55 UTC",
-      "headline": "US DISABLES SHIP ATTEMPTING TO BREACH IRAN BLOCKADE",
-      "detail": "The US military says it disabled a commercial ship after it left an Iranian port and ignored warnings to stop.",
-      "severity": "INFO"
     },
     {
       "timestamp": "27 NOV 2026 · 23:13 UTC",
