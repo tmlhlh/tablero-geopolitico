@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T05:24:06.437306+00:00",
+  "updated_at": "2026-11-29T14:58:25.028012+00:00",
   "market": {
     "brent_usd": 90.84,
     "brent_chg": 0.0
@@ -15,9 +15,15 @@
   },
   "events": [
     {
-      "timestamp": "29 NOV 2026 · 00:00 UTC",
-      "headline": "IRAN WAR LIVE: TANKER ON FIRE IN HORMUZ AS FIGHTING IN YEMEN CONTINUES",
-      "detail": "Iran's navy says an oil tanker caught fire after hitting a naval mine east of the Strait of Hormuz.",
+      "timestamp": "29 NOV 2026 · 12:55 UTC",
+      "headline": "FLAMES RISE FROM BURNING SHIP NEAR STRAIT OF HORMUZ",
+      "detail": "Videos posted online show flames rising from a burning ship off the coast of Oman, near the Strait of Hormuz.",
+      "severity": "INFO"
+    },
+    {
+      "timestamp": "29 NOV 2026 · 10:19 UTC",
+      "headline": "PAKISTAN SENDS TROOPS TO SAUDI ARABIA TO BOOST DEFENCES AGAINST HOUTHIS",
+      "detail": "Announcement comes as Houthi media report Saudi attack on Yemen's Ras Isa port.",
       "severity": "CRÍTICO"
     },
     {
@@ -42,12 +48,6 @@
       "timestamp": "25 NOV 2026 · 07:56 UTC",
       "headline": "LIBYAN FORCES VOW RETALIATION OVER UKRAINIAN ATTACK",
       "detail": "Libyan forces under the command of Khalifa Haftar have vowed to retaliate over a Ukrainian naval drone attack on the port of Benghazi Read Full Article at RT.com",
-      "severity": "CRÍTICO"
-    },
-    {
-      "timestamp": "24 NOV 2026 · 21:17 UTC",
-      "headline": "RT FILMS AT LIBYAN PORT ATTACKED BY UKRAINIAN DRONES (VIDEO)",
-      "detail": "RT has filmed at the Libyan port of Benghazi, where a Russian military vessel reportedly came under attack by Ukrainian sea drones Read Full Article at RT.com",
       "severity": "CRÍTICO"
     }
   ],
