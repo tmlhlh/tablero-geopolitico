@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T23:17:46.952110+00:00",
+  "updated_at": "2026-11-29T05:24:06.437306+00:00",
   "market": {
     "brent_usd": 90.84,
     "brent_chg": 0.0
@@ -15,10 +15,10 @@
   },
   "events": [
     {
-      "timestamp": "28 NOV 2026 · 12:56 UTC",
-      "headline": "NORSE ATLANTIC ENDS FLIGHTS: HOW IRAN WAR CONTINUES TO BATTER AVIATION",
-      "detail": "The Norwegian budget carrier is the latest airline to fold under fuel costs driven by the Strait of Hormuz crisis.",
-      "severity": "INFO"
+      "timestamp": "29 NOV 2026 · 00:00 UTC",
+      "headline": "IRAN WAR LIVE: TANKER ON FIRE IN HORMUZ AS FIGHTING IN YEMEN CONTINUES",
+      "detail": "Iran's navy says an oil tanker caught fire after hitting a naval mine east of the Strait of Hormuz.",
+      "severity": "CRÍTICO"
     },
     {
       "timestamp": "28 NOV 2026 · 00:33 UTC",
