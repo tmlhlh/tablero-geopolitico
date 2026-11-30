@@ -1,23 +1,29 @@
 {
-  "updated_at": "2026-11-30T03:55:08.719602+00:00",
+  "updated_at": "2026-11-30T14:51:55.447353+00:00",
   "market": {
-    "brent_usd": 91.8,
+    "brent_usd": 89.08,
     "brent_chg": 0.0
   },
   "indicators": {
     "ormuz_flow_pct": 8.5,
-    "vix": 23.81,
+    "vix": 23.25,
     "risk_level": "CRÍTICO",
-    "insurance_spread_pct": 3.9
+    "insurance_spread_pct": 3.7
   },
   "ormuz_status": {
     "summary": "CIERRE FACTICIO: Flujo al 8.5%"
   },
   "events": [
     {
-      "timestamp": "29 NOV 2026 · 21:25 UTC",
-      "headline": "HOUTHIS SAY THEY TARGETED SAUDI GAS FACILITIES AND PORT OF JEDDAH",
-      "detail": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
+      "timestamp": "30 NOV 2026 · 11:07 UTC",
+      "headline": "HOUTHIS SAY ‘PEACE’ PROPOSAL SENT TO OMAN FOR MEDIATION WITH SAUDIS",
+      "detail": "The proposal includes a complete ceasefire, ensuring that airports and ports remain open and free from blockade.",
+      "severity": "INFO"
+    },
+    {
+      "timestamp": "30 NOV 2026 · 10:53 UTC",
+      "headline": "IS IRAN CARRYING OUT DOUBLE-TAP ATTACKS ON SHIPS PASSING THROUGH HORMUZ?",
+      "detail": "Experts say repeated strikes are part of Iran's strategy to maximise damage and deter ships from transiting the strait.",
       "severity": "CRÍTICO"
     },
     {
@@ -43,17 +49,11 @@
       "headline": "LIBYAN FORCES VOW RETALIATION OVER UKRAINIAN ATTACK",
       "detail": "Libyan forces under the command of Khalifa Haftar have vowed to retaliate over a Ukrainian naval drone attack on the port of Benghazi Read Full Article at RT.com",
       "severity": "CRÍTICO"
-    },
-    {
-      "timestamp": "24 NOV 2026 · 21:17 UTC",
-      "headline": "RT FILMS AT LIBYAN PORT ATTACKED BY UKRAINIAN DRONES (VIDEO)",
-      "detail": "RT has filmed at the Libyan port of Benghazi, where a Russian military vessel reportedly came under attack by Ukrainian sea drones Read Full Article at RT.com",
-      "severity": "CRÍTICO"
     }
   ],
   "ticker_items": [
-    "BRENT: $91.8 (+0.00%)",
-    "VIX: 23.81",
+    "BRENT: $89.08 (+0.00%)",
+    "VIX: 23.25",
     "ORMUZ: CIERRE FACTICIO: Flujo al 8.5%"
   ]
 }
