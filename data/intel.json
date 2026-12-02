@@ -1,19 +1,31 @@
 {
-  "updated_at": "2026-12-02T01:03:32.152463+00:00",
+  "updated_at": "2026-12-02T23:47:25.260467+00:00",
   "market": {
-    "brent_usd": 91.86,
+    "brent_usd": 93.01,
     "brent_chg": 0.0
   },
   "indicators": {
     "ormuz_flow_pct": 8.5,
-    "vix": 19.26,
+    "vix": 18.38,
     "risk_level": "CRÍTICO",
-    "insurance_spread_pct": 2.3
+    "insurance_spread_pct": 2.0
   },
   "ormuz_status": {
     "summary": "CIERRE FACTICIO: Flujo al 8.5%"
   },
   "events": [
+    {
+      "timestamp": "02 DEC 2026 · 21:22 UTC",
+      "headline": "RUSSIA DEMANDS ANSWERS ON LIBYA PORT ATTACKS",
+      "detail": "Russia has summoned Albania’s and Libya’s ambassadors over Ukrainian naval drone strikes on two Russian vessels in and off Benghazi Read Full Article at RT.com",
+      "severity": "CRÍTICO"
+    },
+    {
+      "timestamp": "02 DEC 2026 · 04:30 UTC",
+      "headline": "UNA FLOTA DE DRONES ‘INVISIBLES’ KAMIKAZE INTIMIDA A RUSIA EN SU RUTA PARA TRANS",
+      "detail": "El hundimiento de una corbeta rusa en Libia obliga a otro convoy vinculado a la industria de defensa a dar media vuelta en el Mediterráneo. Los materiales y geometría de estas lanchas de ataque permit",
+      "severity": "CRÍTICO"
+    },
     {
       "timestamp": "01 DEC 2026 · 10:12 UTC",
       "headline": "MERZ, MELONI REBUKE ZELENSKY OVER ATTACKS ON RUSSIAN SHIPS",
@@ -40,8 +52,8 @@
     }
   ],
   "ticker_items": [
-    "BRENT: $91.86 (+0.00%)",
-    "VIX: 19.26",
+    "BRENT: $93.01 (+0.00%)",
+    "VIX: 18.38",
     "ORMUZ: CIERRE FACTICIO: Flujo al 8.5%"
   ]
 }
