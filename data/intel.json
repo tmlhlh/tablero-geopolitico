@@ -1,30 +1,24 @@
 {
-  "updated_at": "2026-12-01T05:27:36.439605+00:00",
+  "updated_at": "2026-12-02T01:03:32.152463+00:00",
   "market": {
-    "brent_usd": 89.26,
+    "brent_usd": 91.86,
     "brent_chg": 0.0
   },
   "indicators": {
     "ormuz_flow_pct": 8.5,
-    "vix": 21.96,
+    "vix": 19.26,
     "risk_level": "CRÍTICO",
-    "insurance_spread_pct": 3.2
+    "insurance_spread_pct": 2.3
   },
   "ormuz_status": {
     "summary": "CIERRE FACTICIO: Flujo al 8.5%"
   },
   "events": [
     {
-      "timestamp": "01 DEC 2026 · 04:30 UTC",
-      "headline": "ANA PALACIO, EXMINISTRA: “EL ESTRECHO DE ORMUZ SE NOS HA SENTADO EN EL SOFÁ” ",
-      "detail": "La política del PP describe en su nuevo libro cómo lo que vivíamos era una excepción. Toca espabilar",
-      "severity": "INFO"
-    },
-    {
-      "timestamp": "01 DEC 2026 · 00:00 UTC",
-      "headline": "IRAN WAR LIVE: IRAN VOWS NEW NAVAL STEPS TO COUNTER US BLOCKADE ‘SOON’",
-      "detail": "Iranian Navy Commander Shahram Irani says Tehran will \"soon\" take new actions at sea to counter the US naval blockade.",
-      "severity": "INFO"
+      "timestamp": "01 DEC 2026 · 10:12 UTC",
+      "headline": "MERZ, MELONI REBUKE ZELENSKY OVER ATTACKS ON RUSSIAN SHIPS",
+      "detail": "Rome and Berlin have urged Kiev to rein in attacks beyond Ukraine after drone strikes on Russian vessels raised fears of wider escalation Read Full Article at RT.com",
+      "severity": "CRÍTICO"
     },
     {
       "timestamp": "28 NOV 2026 · 00:33 UTC",
@@ -43,17 +37,11 @@
       "headline": "NATO GAVE KIEV NAVAL STRIKE CAPABILITY. THEN THE UKRAINIANS ATTACKED LIBYA",
       "detail": "The Ukrainian attack on a Russian ship in Libya fits a long pattern of Western military adventurism causing blowback Read Full Article at RT.com",
       "severity": "CRÍTICO"
-    },
-    {
-      "timestamp": "25 NOV 2026 · 07:56 UTC",
-      "headline": "LIBYAN FORCES VOW RETALIATION OVER UKRAINIAN ATTACK",
-      "detail": "Libyan forces under the command of Khalifa Haftar have vowed to retaliate over a Ukrainian naval drone attack on the port of Benghazi Read Full Article at RT.com",
-      "severity": "CRÍTICO"
     }
   ],
   "ticker_items": [
-    "BRENT: $89.26 (+0.00%)",
-    "VIX: 21.96",
+    "BRENT: $91.86 (+0.00%)",
+    "VIX: 19.26",
     "ORMUZ: CIERRE FACTICIO: Flujo al 8.5%"
   ]
 }
