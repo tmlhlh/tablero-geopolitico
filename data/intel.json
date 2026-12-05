@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T12:53:30.233794+00:00",
+  "updated_at": "2026-12-05T21:05:55.939426+00:00",
   "market": {
     "brent_usd": 91.63,
     "brent_chg": 0.0
@@ -15,27 +15,15 @@
   },
   "events": [
     {
-      "timestamp": "05 DEC 2026 · 12:31 UTC",
-      "headline": "YEMEN’S HOUTHIS ATTACK SAUDI ARABIA’S RED SEA PORT AS COALITION BOMBS SANAA",
-      "detail": "The Saudi-led coalition said it intercepted and destroyed several drones launched by the Houthis towards the kingdom.",
-      "severity": "CRÍTICO"
-    },
-    {
-      "timestamp": "05 DEC 2026 · 12:28 UTC",
+      "timestamp": "05 DEC 2026 · 19:04 UTC",
       "headline": "PILOT RESCUED AFTER US FIGHTER JET DOWNED IN STRAIT OF HORMUZ",
       "detail": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
       "severity": "INFO"
     },
     {
-      "timestamp": "05 DEC 2026 · 11:57 UTC",
+      "timestamp": "05 DEC 2026 · 13:55 UTC",
       "headline": "IRÁN APUNTA A EE.UU. TRAS EL CHOQUE DEL CAZA F-16 EN EL ESTRECHO DE ORMUZ Y DICE",
       "detail": "Un portavoz del Ejército afirmó que el incidente fue un error operativo y a una identificación errónea por parte del Centcom",
-      "severity": "INFO"
-    },
-    {
-      "timestamp": "05 DEC 2026 · 11:29 UTC",
-      "headline": "US F-16 AIRCRAFT DOWNED NEAR HORMUZ: WHAT HAPPENED AND HOW?",
-      "detail": "Conflicting reports emerge as US F-16 jet crashes near Iranian waters.",
       "severity": "INFO"
     },
     {
@@ -49,6 +37,18 @@
       "headline": "RESCATADO UN PILOTO DE EE UU CERCA DEL ESTRECHO DE ORMUZ TRAS LA CAÍDA DE SU AVI",
       "detail": "Los primeros indicios apuntan a que el F-16 fue derribado, según medios estadounidenses",
       "severity": "INFO"
+    },
+    {
+      "timestamp": "03 DEC 2026 · 14:17 UTC",
+      "headline": "IRAN SAYS FIVE SHIPS HIT MINES IN HORMUZ",
+      "detail": "Iran has reported fresh tanker blasts in the Strait of Hormuz after US President Donald Trump dismissed the need for a peace deal Read Full Article at RT.com",
+      "severity": "CRÍTICO"
+    },
+    {
+      "timestamp": "02 DEC 2026 · 21:22 UTC",
+      "headline": "RUSSIA DEMANDS ANSWERS ON LIBYA PORT ATTACKS",
+      "detail": "Russia has summoned Albania’s and Libya’s ambassadors over Ukrainian naval drone strikes on two Russian vessels in and off Benghazi Read Full Article at RT.com",
+      "severity": "CRÍTICO"
     }
   ],
   "ticker_items": [
