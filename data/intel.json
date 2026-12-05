@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T03:17:55.055249+00:00",
+  "updated_at": "2026-12-05T12:53:30.233794+00:00",
   "market": {
     "brent_usd": 91.63,
     "brent_chg": 0.0
@@ -15,40 +15,40 @@
   },
   "events": [
     {
-      "timestamp": "05 DEC 2026 · 02:14 UTC",
-      "headline": "TRUMP SAYS PILOT OF F-16 JET DOWNED NEAR STRAIT OF HORMUZ ‘IN GOOD SHAPE’",
-      "detail": "Investigation under way to determine whether the aircraft went down due to enemy fire or a technical malfunction.",
+      "timestamp": "05 DEC 2026 · 12:31 UTC",
+      "headline": "YEMEN’S HOUTHIS ATTACK SAUDI ARABIA’S RED SEA PORT AS COALITION BOMBS SANAA",
+      "detail": "The Saudi-led coalition said it intercepted and destroyed several drones launched by the Houthis towards the kingdom.",
       "severity": "CRÍTICO"
     },
     {
-      "timestamp": "05 DEC 2026 · 01:02 UTC",
-      "headline": "UN CAZA F-16 DE EE.UU. SE ESTRELLÓ EN EL ESTRECHO DE ORMUZ Y UN DRON NAVAL RESCA",
-      "detail": "Trump afirmó que todavía no está claro si el avión fue derribado o sufrió un desperfecto mecánico",
+      "timestamp": "05 DEC 2026 · 12:28 UTC",
+      "headline": "PILOT RESCUED AFTER US FIGHTER JET DOWNED IN STRAIT OF HORMUZ",
+      "detail": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
       "severity": "INFO"
     },
     {
-      "timestamp": "05 DEC 2026 · 00:00 UTC",
-      "headline": "IRAN WAR LIVE: US AIR FORCE F-16 CRASHES NEAR STRAIT OF HORMUZ",
-      "detail": "A US F-16 war jet crashes near the Strait of Hormuz, with the pilot rescued and the cause currently under investigation.",
+      "timestamp": "05 DEC 2026 · 11:57 UTC",
+      "headline": "IRÁN APUNTA A EE.UU. TRAS EL CHOQUE DEL CAZA F-16 EN EL ESTRECHO DE ORMUZ Y DICE",
+      "detail": "Un portavoz del Ejército afirmó que el incidente fue un error operativo y a una identificación errónea por parte del Centcom",
       "severity": "INFO"
     },
     {
-      "timestamp": "04 DEC 2026 · 20:05 UTC",
-      "headline": "IRAN SEEKS COLLECTIVE COOPERATION AS IT HOSTS ECO SUMMIT MONTHS INTO WAR",
-      "detail": "Senior officials from 10 nations convene in Tehran amid conflict, sanctions, inflation and a naval blockade by the US.",
+      "timestamp": "05 DEC 2026 · 11:29 UTC",
+      "headline": "US F-16 AIRCRAFT DOWNED NEAR HORMUZ: WHAT HAPPENED AND HOW?",
+      "detail": "Conflicting reports emerge as US F-16 jet crashes near Iranian waters.",
       "severity": "INFO"
     },
     {
-      "timestamp": "03 DEC 2026 · 19:10 UTC",
-      "headline": "NAVAL CHIEF WAS KILLED DURING SAUDI EXERCISE, SYRIA SAYS, AS HOUTHIS CLAIM ATTAC",
-      "detail": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
-      "severity": "CRÍTICO"
+      "timestamp": "05 DEC 2026 · 08:06 UTC",
+      "headline": "AMERICAN F-16 CRASHES NEAR HORMUZ",
+      "detail": "A US F-16 fighter jet crashed near the Strait of Hormuz and its pilot was rescued, US President Donald Trump has said Read Full Article at RT.com",
+      "severity": "INFO"
     },
     {
-      "timestamp": "03 DEC 2026 · 14:17 UTC",
-      "headline": "IRAN SAYS FIVE SHIPS HIT MINES IN HORMUZ",
-      "detail": "Iran has reported fresh tanker blasts in the Strait of Hormuz after US President Donald Trump dismissed the need for a peace deal Read Full Article at RT.com",
-      "severity": "CRÍTICO"
+      "timestamp": "04 DEC 2026 · 23:26 UTC",
+      "headline": "RESCATADO UN PILOTO DE EE UU CERCA DEL ESTRECHO DE ORMUZ TRAS LA CAÍDA DE SU AVI",
+      "detail": "Los primeros indicios apuntan a que el F-16 fue derribado, según medios estadounidenses",
+      "severity": "INFO"
     }
   ],
   "ticker_items": [
