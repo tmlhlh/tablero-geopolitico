@@ -1,19 +1,37 @@
 {
-  "updated_at": "2026-12-04T21:20:11.139404+00:00",
+  "updated_at": "2026-12-05T03:17:55.055249+00:00",
   "market": {
-    "brent_usd": 91.54,
+    "brent_usd": 91.63,
     "brent_chg": 0.0
   },
   "indicators": {
     "ormuz_flow_pct": 8.5,
-    "vix": 21.73,
+    "vix": 21.67,
     "risk_level": "CRÍTICO",
-    "insurance_spread_pct": 3.2
+    "insurance_spread_pct": 3.1
   },
   "ormuz_status": {
     "summary": "CIERRE FACTICIO: Flujo al 8.5%"
   },
   "events": [
+    {
+      "timestamp": "05 DEC 2026 · 02:14 UTC",
+      "headline": "TRUMP SAYS PILOT OF F-16 JET DOWNED NEAR STRAIT OF HORMUZ ‘IN GOOD SHAPE’",
+      "detail": "Investigation under way to determine whether the aircraft went down due to enemy fire or a technical malfunction.",
+      "severity": "CRÍTICO"
+    },
+    {
+      "timestamp": "05 DEC 2026 · 01:02 UTC",
+      "headline": "UN CAZA F-16 DE EE.UU. SE ESTRELLÓ EN EL ESTRECHO DE ORMUZ Y UN DRON NAVAL RESCA",
+      "detail": "Trump afirmó que todavía no está claro si el avión fue derribado o sufrió un desperfecto mecánico",
+      "severity": "INFO"
+    },
+    {
+      "timestamp": "05 DEC 2026 · 00:00 UTC",
+      "headline": "IRAN WAR LIVE: US AIR FORCE F-16 CRASHES NEAR STRAIT OF HORMUZ",
+      "detail": "A US F-16 war jet crashes near the Strait of Hormuz, with the pilot rescued and the cause currently under investigation.",
+      "severity": "INFO"
+    },
     {
       "timestamp": "04 DEC 2026 · 20:05 UTC",
       "headline": "IRAN SEEKS COLLECTIVE COOPERATION AS IT HOSTS ECO SUMMIT MONTHS INTO WAR",
@@ -31,29 +49,11 @@
       "headline": "IRAN SAYS FIVE SHIPS HIT MINES IN HORMUZ",
       "detail": "Iran has reported fresh tanker blasts in the Strait of Hormuz after US President Donald Trump dismissed the need for a peace deal Read Full Article at RT.com",
       "severity": "CRÍTICO"
-    },
-    {
-      "timestamp": "02 DEC 2026 · 21:22 UTC",
-      "headline": "RUSSIA DEMANDS ANSWERS ON LIBYA PORT ATTACKS",
-      "detail": "Russia has summoned Albania’s and Libya’s ambassadors over Ukrainian naval drone strikes on two Russian vessels in and off Benghazi Read Full Article at RT.com",
-      "severity": "CRÍTICO"
-    },
-    {
-      "timestamp": "01 DEC 2026 · 10:12 UTC",
-      "headline": "MERZ, MELONI REBUKE ZELENSKY OVER ATTACKS ON RUSSIAN SHIPS",
-      "detail": "Rome and Berlin have urged Kiev to rein in attacks beyond Ukraine after drone strikes on Russian vessels raised fears of wider escalation Read Full Article at RT.com",
-      "severity": "CRÍTICO"
-    },
-    {
-      "timestamp": "28 NOV 2026 · 00:33 UTC",
-      "headline": "US STRIKES ALLEGED IRAN BLOCKADE RUNNER (VIDEO)",
-      "detail": "The US military has released footage of a strike on a bulk carrier accused of breaching the naval blockade of Iranian ports Read Full Article at RT.com",
-      "severity": "CRÍTICO"
     }
   ],
   "ticker_items": [
-    "BRENT: $91.54 (+0.00%)",
-    "VIX: 21.73",
+    "BRENT: $91.63 (+0.00%)",
+    "VIX: 21.67",
     "ORMUZ: CIERRE FACTICIO: Flujo al 8.5%"
   ]
 }
