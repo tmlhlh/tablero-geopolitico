@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T11:25:59.517433+00:00",
+  "updated_at": "2026-12-06T19:49:13.604306+00:00",
   "market": {
     "brent_usd": 91.63,
     "brent_chg": 0.0
@@ -15,9 +15,15 @@
   },
   "events": [
     {
-      "timestamp": "06 DEC 2026 · 10:23 UTC",
-      "headline": "IRAN SAYS IT SEIZED US SEA DRONE THAT RESCUED DOWNED F-16 PILOT",
-      "detail": "Iran released video it says shows the US-made drone boat used to rescue a pilot from a downed F-16 jet over the Strait.",
+      "timestamp": "06 DEC 2026 · 13:40 UTC",
+      "headline": "WHAT BROUGHT DOWN THE US F-16 OVER HORMUZ: IRAN OR FRIENDLY FIRE?",
+      "detail": "Iran first claimed it shot the jet down, then blamed US friendly fire. Washington says it is investigating the cause.",
+      "severity": "INFO"
+    },
+    {
+      "timestamp": "06 DEC 2026 · 12:20 UTC",
+      "headline": "FIVE OIL TANKERS CATCH FIRE DURING COVERT HORMUZ OPERATION – IRAN (VIDEO)",
+      "detail": "Iran says five oil tankers were rocked by explosions and caught fire after violating its shipping restrictions in the Strait of Hormuz Read Full Article at RT.com",
       "severity": "INFO"
     },
     {
@@ -30,12 +36,6 @@
       "timestamp": "05 DEC 2026 · 08:06 UTC",
       "headline": "AMERICAN F-16 CRASHES NEAR HORMUZ",
       "detail": "A US F-16 fighter jet crashed near the Strait of Hormuz and its pilot was rescued, US President Donald Trump has said Read Full Article at RT.com",
-      "severity": "INFO"
-    },
-    {
-      "timestamp": "04 DEC 2026 · 23:26 UTC",
-      "headline": "RESCATADO UN PILOTO DE EE UU CERCA DEL ESTRECHO DE ORMUZ TRAS LA CAÍDA DE SU AVI",
-      "detail": "Los primeros indicios apuntan a que el F-16 fue derribado, según medios estadounidenses",
       "severity": "INFO"
     },
     {
