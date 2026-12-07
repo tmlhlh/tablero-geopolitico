@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-06T19:49:13.604306+00:00",
+  "updated_at": "2026-12-07T01:42:40.959487+00:00",
   "market": {
-    "brent_usd": 91.63,
+    "brent_usd": 92.5,
     "brent_chg": 0.0
   },
   "indicators": {
@@ -15,9 +15,15 @@
   },
   "events": [
     {
-      "timestamp": "06 DEC 2026 · 13:40 UTC",
-      "headline": "WHAT BROUGHT DOWN THE US F-16 OVER HORMUZ: IRAN OR FRIENDLY FIRE?",
-      "detail": "Iran first claimed it shot the jet down, then blamed US friendly fire. Washington says it is investigating the cause.",
+      "timestamp": "07 DEC 2026 · 00:45 UTC",
+      "headline": "FIGHTER JET DOWNED NEAR HORMUZ WAS 'FRIENDLY FIRE' INCIDENT, US MILITARY SAYS",
+      "detail": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+      "severity": "INFO"
+    },
+    {
+      "timestamp": "07 DEC 2026 · 00:00 UTC",
+      "headline": "IRAN WAR LIVE: US SAYS F-16 DOWNED NEAR HORMUZ HIT BY ANOTHER US AIRCRAFT",
+      "detail": "US military says the fighter jet was shot down due to 'incorrect targeting' by another US aircraft.",
       "severity": "INFO"
     },
     {
@@ -43,16 +49,10 @@
       "headline": "IRAN SAYS FIVE SHIPS HIT MINES IN HORMUZ",
       "detail": "Iran has reported fresh tanker blasts in the Strait of Hormuz after US President Donald Trump dismissed the need for a peace deal Read Full Article at RT.com",
       "severity": "CRÍTICO"
-    },
-    {
-      "timestamp": "02 DEC 2026 · 21:22 UTC",
-      "headline": "RUSSIA DEMANDS ANSWERS ON LIBYA PORT ATTACKS",
-      "detail": "Russia has summoned Albania’s and Libya’s ambassadors over Ukrainian naval drone strikes on two Russian vessels in and off Benghazi Read Full Article at RT.com",
-      "severity": "CRÍTICO"
     }
   ],
   "ticker_items": [
-    "BRENT: $91.63 (+0.00%)",
+    "BRENT: $92.5 (+0.00%)",
     "VIX: 21.67",
     "ORMUZ: CIERRE FACTICIO: Flujo al 8.5%"
   ]
