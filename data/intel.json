@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-07T10:55:56.329587+00:00",
+  "updated_at": "2026-12-08T00:18:19.240885+00:00",
   "market": {
-    "brent_usd": 92.38,
+    "brent_usd": 89.33,
     "brent_chg": 0.0
   },
   "indicators": {
     "ormuz_flow_pct": 8.5,
-    "vix": 22.16,
+    "vix": 23.26,
     "risk_level": "CRÍTICO",
-    "insurance_spread_pct": 3.3
+    "insurance_spread_pct": 3.7
   },
   "ormuz_status": {
     "summary": "CIERRE FACTICIO: Flujo al 8.5%"
   },
   "events": [
     {
+      "timestamp": "07 DEC 2026 · 11:42 UTC",
+      "headline": "RT GETS EXCLUSIVE LOOK AT LIBYA’S NAVAL DEFENSES FOLLOWING UKRAINIAN STRIKES (VI",
+      "detail": "RT gains exclusive access to Libya’s naval forces tightening security after deadly Ukrainian strikes killed two Libyan servicemen last month Read Full Article at RT.com",
+      "severity": "CRÍTICO"
+    },
+    {
       "timestamp": "07 DEC 2026 · 10:49 UTC",
       "headline": "FIGHTER JET DOWNED NEAR HORMUZ WAS 'FRIENDLY FIRE' INCIDENT, US MILITARY SAYS",
       "detail": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
       "severity": "INFO"
-    },
-    {
-      "timestamp": "07 DEC 2026 · 08:07 UTC",
-      "headline": "US MILITARY ATTACKS LPG TANKER IN GULF OF OMAN",
-      "detail": "The US says it ‘disabled’ a ship in the Gulf of Oman.",
-      "severity": "CRÍTICO"
     },
     {
       "timestamp": "07 DEC 2026 · 06:56 UTC",
@@ -45,15 +45,15 @@
       "severity": "INFO"
     },
     {
-      "timestamp": "05 DEC 2026 · 19:04 UTC",
-      "headline": "PILOT RESCUED AFTER US FIGHTER JET DOWNED IN STRAIT OF HORMUZ",
-      "detail": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "timestamp": "05 DEC 2026 · 08:06 UTC",
+      "headline": "AMERICAN F-16 CRASHES NEAR HORMUZ",
+      "detail": "A US F-16 fighter jet crashed near the Strait of Hormuz and its pilot was rescued, US President Donald Trump has said Read Full Article at RT.com",
       "severity": "INFO"
     }
   ],
   "ticker_items": [
-    "BRENT: $92.38 (+0.00%)",
-    "VIX: 22.16",
+    "BRENT: $89.33 (+0.00%)",
+    "VIX: 23.26",
     "ORMUZ: CIERRE FACTICIO: Flujo al 8.5%"
   ]
 }
