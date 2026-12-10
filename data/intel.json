@@ -1,19 +1,25 @@
 {
-  "updated_at": "2026-12-10T00:32:20.783096+00:00",
+  "updated_at": "2026-12-10T14:59:50.283974+00:00",
   "market": {
-    "brent_usd": 88.2,
+    "brent_usd": 90.46,
     "brent_chg": 0.0
   },
   "indicators": {
     "ormuz_flow_pct": 8.5,
-    "vix": 20.73,
+    "vix": 20.47,
     "risk_level": "CRÍTICO",
-    "insurance_spread_pct": 2.8
+    "insurance_spread_pct": 2.7
   },
   "ormuz_status": {
     "summary": "CIERRE FACTICIO: Flujo al 8.5%"
   },
   "events": [
+    {
+      "timestamp": "10 DEC 2026 · 11:04 UTC",
+      "headline": "GREECE REFUSES FURTHER ARMS FUNDING FOR UKRAINE – MEDIA",
+      "detail": "Greece is reportedly withholding contributions to the PURL military aid fund due to political fallout from Kiev’s naval drone operations Read Full Article at RT.com",
+      "severity": "INFO"
+    },
     {
       "timestamp": "07 DEC 2026 · 11:42 UTC",
       "headline": "RT GETS EXCLUSIVE LOOK AT LIBYA’S NAVAL DEFENSES FOLLOWING UKRAINIAN STRIKES (VI",
@@ -43,17 +49,11 @@
       "headline": "AMERICAN F-16 CRASHES NEAR HORMUZ",
       "detail": "A US F-16 fighter jet crashed near the Strait of Hormuz and its pilot was rescued, US President Donald Trump has said Read Full Article at RT.com",
       "severity": "INFO"
-    },
-    {
-      "timestamp": "03 DEC 2026 · 14:17 UTC",
-      "headline": "IRAN SAYS FIVE SHIPS HIT MINES IN HORMUZ",
-      "detail": "Iran has reported fresh tanker blasts in the Strait of Hormuz after US President Donald Trump dismissed the need for a peace deal Read Full Article at RT.com",
-      "severity": "CRÍTICO"
     }
   ],
   "ticker_items": [
-    "BRENT: $88.2 (+0.00%)",
-    "VIX: 20.73",
+    "BRENT: $90.46 (+0.00%)",
+    "VIX: 20.47",
     "ORMUZ: CIERRE FACTICIO: Flujo al 8.5%"
   ]
 }
