@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-12T01:05:48.234006+00:00",
+  "updated_at": "2026-12-12T16:25:27.827741+00:00",
   "market": {
-    "brent_usd": 82.74,
+    "brent_usd": 83.04,
     "brent_chg": 0.0
   },
   "indicators": {
@@ -52,7 +52,7 @@
     }
   ],
   "ticker_items": [
-    "BRENT: $82.74 (+0.00%)",
+    "BRENT: $83.04 (+0.00%)",
     "VIX: 23.25",
     "ORMUZ: CIERRE FACTICIO: Flujo al 8.5%"
   ]
