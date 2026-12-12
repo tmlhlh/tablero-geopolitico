@@ -1,19 +1,37 @@
 {
-  "updated_at": "2026-12-11T07:32:30.513734+00:00",
+  "updated_at": "2026-12-12T01:05:48.234006+00:00",
   "market": {
-    "brent_usd": 86.79,
+    "brent_usd": 82.74,
     "brent_chg": 0.0
   },
   "indicators": {
     "ormuz_flow_pct": 8.5,
-    "vix": 26.23,
+    "vix": 23.25,
     "risk_level": "CRÍTICO",
-    "insurance_spread_pct": 4.7
+    "insurance_spread_pct": 3.7
   },
   "ormuz_status": {
     "summary": "CIERRE FACTICIO: Flujo al 8.5%"
   },
   "events": [
+    {
+      "timestamp": "11 DEC 2026 · 16:27 UTC",
+      "headline": "US PILOT MISTAKENLY ‘LOCKED ON’ TO F-16 DOWNED OVER HORMUZ – CNN",
+      "detail": "An American pilot locked on to a US F-16 over the Strait of Hormuz, resulting in its destruction, CNN has reported Read Full Article at RT.com",
+      "severity": "INFO"
+    },
+    {
+      "timestamp": "11 DEC 2026 · 13:30 UTC",
+      "headline": "MELONI DRAWS ‘RED LINE’ FOR ZELENSKY",
+      "detail": "Italian PM Giorgia Meloni has warned Vladimir Zelensky against dragging Libya into the conflict with Russia after Ukrainian maritime attacks Read Full Article at RT.com",
+      "severity": "CRÍTICO"
+    },
+    {
+      "timestamp": "11 DEC 2026 · 10:25 UTC",
+      "headline": "IRAN CLOSES HORMUZ TO ALL VESSELS CALLING AT ISRAELI PORTS",
+      "detail": "Iran has said that it has barred any vessels docking at Israeli ports from passing through the Strait of Hormuz for two years Read Full Article at RT.com",
+      "severity": "INFO"
+    },
     {
       "timestamp": "10 DEC 2026 · 11:04 UTC",
       "headline": "GREECE REFUSES FURTHER ARMS FUNDING FOR UKRAINE – MEDIA",
@@ -31,29 +49,11 @@
       "headline": "US STRIKES TANKER IN GULF OF OMAN (VIDEO)",
       "detail": "The US military has struck an Angola-flagged tanker in the Gulf of Oman over an alleged attempt to breach its naval blockade of Iran Read Full Article at RT.com",
       "severity": "CRÍTICO"
-    },
-    {
-      "timestamp": "07 DEC 2026 · 06:40 UTC",
-      "headline": "US F-16 DOWNED BY ‘INCORRECT TARGETING’ – CENTCOM",
-      "detail": "A US F-16 fighter jet that crashed near the Strait of Hormuz was mistakenly targeted by another US aircraft, CENTCOM said Read Full Article at RT.com",
-      "severity": "INFO"
-    },
-    {
-      "timestamp": "06 DEC 2026 · 12:20 UTC",
-      "headline": "FIVE OIL TANKERS CATCH FIRE DURING COVERT HORMUZ OPERATION – IRAN (VIDEO)",
-      "detail": "Iran says five oil tankers were rocked by explosions and caught fire after violating its shipping restrictions in the Strait of Hormuz Read Full Article at RT.com",
-      "severity": "INFO"
-    },
-    {
-      "timestamp": "05 DEC 2026 · 08:06 UTC",
-      "headline": "AMERICAN F-16 CRASHES NEAR HORMUZ",
-      "detail": "A US F-16 fighter jet crashed near the Strait of Hormuz and its pilot was rescued, US President Donald Trump has said Read Full Article at RT.com",
-      "severity": "INFO"
     }
   ],
   "ticker_items": [
-    "BRENT: $86.79 (+0.00%)",
-    "VIX: 26.23",
+    "BRENT: $82.74 (+0.00%)",
+    "VIX: 23.25",
     "ORMUZ: CIERRE FACTICIO: Flujo al 8.5%"
   ]
 }
