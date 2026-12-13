@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-12T16:25:27.827741+00:00",
+  "updated_at": "2026-12-13T06:42:36.144366+00:00",
   "market": {
     "brent_usd": 83.04,
     "brent_chg": 0.0
   },
   "indicators": {
-    "ormuz_flow_pct": 8.5,
+    "ormuz_flow_pct": 87.4,
     "vix": 23.25,
-    "risk_level": "CRÍTICO",
+    "risk_level": "MEDIO",
     "insurance_spread_pct": 3.7
   },
   "ormuz_status": {
-    "summary": "CIERRE FACTICIO: Flujo al 8.5%"
+    "summary": "ESTRECHO OPERATIVO"
   },
   "events": [
     {
@@ -43,17 +43,11 @@
       "headline": "RT GETS EXCLUSIVE LOOK AT LIBYA’S NAVAL DEFENSES FOLLOWING UKRAINIAN STRIKES (VI",
       "detail": "RT gains exclusive access to Libya’s naval forces tightening security after deadly Ukrainian strikes killed two Libyan servicemen last month Read Full Article at RT.com",
       "severity": "CRÍTICO"
-    },
-    {
-      "timestamp": "07 DEC 2026 · 06:56 UTC",
-      "headline": "US STRIKES TANKER IN GULF OF OMAN (VIDEO)",
-      "detail": "The US military has struck an Angola-flagged tanker in the Gulf of Oman over an alleged attempt to breach its naval blockade of Iran Read Full Article at RT.com",
-      "severity": "CRÍTICO"
     }
   ],
   "ticker_items": [
     "BRENT: $83.04 (+0.00%)",
     "VIX: 23.25",
-    "ORMUZ: CIERRE FACTICIO: Flujo al 8.5%"
+    "ORMUZ: ESTRECHO OPERATIVO"
   ]
 }
