@@ -1,19 +1,31 @@
 {
-  "updated_at": "2026-12-13T06:42:36.144366+00:00",
+  "updated_at": "2026-12-13T22:31:38.082936+00:00",
   "market": {
     "brent_usd": 83.04,
     "brent_chg": 0.0
   },
   "indicators": {
-    "ormuz_flow_pct": 87.4,
+    "ormuz_flow_pct": 8.5,
     "vix": 23.25,
-    "risk_level": "MEDIO",
+    "risk_level": "CRÍTICO",
     "insurance_spread_pct": 3.7
   },
   "ormuz_status": {
-    "summary": "ESTRECHO OPERATIVO"
+    "summary": "CIERRE FACTICIO: Flujo al 8.5%"
   },
   "events": [
+    {
+      "timestamp": "13 DEC 2026 · 20:25 UTC",
+      "headline": "HOUTHIS CLAIM ATTACKS ON SAUDI PORT AND OIL PIPELINE (VIDEOS, PHOTOS)",
+      "detail": "Yemen’s Houthis said they struck five targets in Saudi Arabia, including Jeddah port and the kingdom’s East-West oil pipeline Read Full Article at RT.com",
+      "severity": "CRÍTICO"
+    },
+    {
+      "timestamp": "13 DEC 2026 · 16:41 UTC",
+      "headline": "IRAN’S FM MAKES HISTORIC LIBYA VISIT IN PUSH FOR AFRICAN TIES",
+      "detail": "Iran’s Foreign Minister Abbas Araghchi is visiting Libya and Niger as Tehran seeks new markets amid a US naval blockade.",
+      "severity": "INFO"
+    },
     {
       "timestamp": "11 DEC 2026 · 16:27 UTC",
       "headline": "US PILOT MISTAKENLY ‘LOCKED ON’ TO F-16 DOWNED OVER HORMUZ – CNN",
@@ -37,17 +49,11 @@
       "headline": "GREECE REFUSES FURTHER ARMS FUNDING FOR UKRAINE – MEDIA",
       "detail": "Greece is reportedly withholding contributions to the PURL military aid fund due to political fallout from Kiev’s naval drone operations Read Full Article at RT.com",
       "severity": "INFO"
-    },
-    {
-      "timestamp": "07 DEC 2026 · 11:42 UTC",
-      "headline": "RT GETS EXCLUSIVE LOOK AT LIBYA’S NAVAL DEFENSES FOLLOWING UKRAINIAN STRIKES (VI",
-      "detail": "RT gains exclusive access to Libya’s naval forces tightening security after deadly Ukrainian strikes killed two Libyan servicemen last month Read Full Article at RT.com",
-      "severity": "CRÍTICO"
     }
   ],
   "ticker_items": [
     "BRENT: $83.04 (+0.00%)",
     "VIX: 23.25",
-    "ORMUZ: ESTRECHO OPERATIVO"
+    "ORMUZ: CIERRE FACTICIO: Flujo al 8.5%"
   ]
 }
