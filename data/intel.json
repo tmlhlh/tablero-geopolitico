@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-13T22:31:38.082936+00:00",
+  "updated_at": "2026-12-14T10:25:38.252855+00:00",
   "market": {
-    "brent_usd": 83.04,
+    "brent_usd": 84.28,
     "brent_chg": 0.0
   },
   "indicators": {
-    "ormuz_flow_pct": 8.5,
-    "vix": 23.25,
-    "risk_level": "CRÍTICO",
-    "insurance_spread_pct": 3.7
+    "ormuz_flow_pct": 68.1,
+    "vix": 23.04,
+    "risk_level": "MEDIO",
+    "insurance_spread_pct": 3.6
   },
   "ormuz_status": {
-    "summary": "CIERRE FACTICIO: Flujo al 8.5%"
+    "summary": "ESTRECHO OPERATIVO"
   },
   "events": [
     {
@@ -19,12 +19,6 @@
       "headline": "HOUTHIS CLAIM ATTACKS ON SAUDI PORT AND OIL PIPELINE (VIDEOS, PHOTOS)",
       "detail": "Yemen’s Houthis said they struck five targets in Saudi Arabia, including Jeddah port and the kingdom’s East-West oil pipeline Read Full Article at RT.com",
       "severity": "CRÍTICO"
-    },
-    {
-      "timestamp": "13 DEC 2026 · 16:41 UTC",
-      "headline": "IRAN’S FM MAKES HISTORIC LIBYA VISIT IN PUSH FOR AFRICAN TIES",
-      "detail": "Iran’s Foreign Minister Abbas Araghchi is visiting Libya and Niger as Tehran seeks new markets amid a US naval blockade.",
-      "severity": "INFO"
     },
     {
       "timestamp": "11 DEC 2026 · 16:27 UTC",
@@ -52,8 +46,8 @@
     }
   ],
   "ticker_items": [
-    "BRENT: $83.04 (+0.00%)",
-    "VIX: 23.25",
-    "ORMUZ: CIERRE FACTICIO: Flujo al 8.5%"
+    "BRENT: $84.28 (+0.00%)",
+    "VIX: 23.04",
+    "ORMUZ: ESTRECHO OPERATIVO"
   ]
 }
