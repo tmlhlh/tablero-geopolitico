@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-14T10:25:38.252855+00:00",
+  "updated_at": "2026-12-15T08:13:50.905418+00:00",
   "market": {
-    "brent_usd": 84.28,
+    "brent_usd": 85.12,
     "brent_chg": 0.0
   },
   "indicators": {
-    "ormuz_flow_pct": 68.1,
-    "vix": 23.04,
+    "ormuz_flow_pct": 78.2,
+    "vix": 24.61,
     "risk_level": "MEDIO",
-    "insurance_spread_pct": 3.6
+    "insurance_spread_pct": 4.2
   },
   "ormuz_status": {
     "summary": "ESTRECHO OPERATIVO"
@@ -46,8 +46,8 @@
     }
   ],
   "ticker_items": [
-    "BRENT: $84.28 (+0.00%)",
-    "VIX: 23.04",
+    "BRENT: $85.12 (+0.00%)",
+    "VIX: 24.61",
     "ORMUZ: ESTRECHO OPERATIVO"
   ]
 }
