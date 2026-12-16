@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-16T15:45:46.745504+00:00",
+  "updated_at": "2026-12-16T22:52:17.116950+00:00",
   "market": {
-    "brent_usd": 83.87,
+    "brent_usd": 84.89,
     "brent_chg": 0.0
   },
   "indicators": {
     "ormuz_flow_pct": 8.5,
-    "vix": 24.78,
+    "vix": 23.77,
     "risk_level": "CRÍTICO",
-    "insurance_spread_pct": 4.2
+    "insurance_spread_pct": 3.9
   },
   "ormuz_status": {
     "summary": "CIERRE FACTICIO: Flujo al 8.5%"
   },
   "events": [
     {
-      "timestamp": "16 DEC 2026 · 12:36 UTC",
-      "headline": "IRAN SAYS IT HAS BEGUN TO BREAK THE US NAVAL BLOCKADE: WHAT ARE ITS OPTIONS?",
-      "detail": "Top security official says orders issued to armed forces to challenge US blockade amid mounting economic challenges.",
-      "severity": "INFO"
+      "timestamp": "16 DEC 2026 · 21:36 UTC",
+      "headline": "ESTUVO 60 HORAS EN UN BARCO HUNDIDO A 30 METROS DE PROFUNDIDAD Y FUE EL ÚNICO SO",
+      "detail": "Harrison Okene permaneció tres días atrapado en una burbuja de aire tras el naufragio del Jascon-4 frente a las costas de Nigeria; su rescate desafió los límites de la supervivencia humana",
+      "severity": "CRÍTICO"
     },
     {
       "timestamp": "13 DEC 2026 · 20:25 UTC",
@@ -52,8 +52,8 @@
     }
   ],
   "ticker_items": [
-    "BRENT: $83.87 (+0.00%)",
-    "VIX: 24.78",
+    "BRENT: $84.89 (+0.00%)",
+    "VIX: 23.77",
     "ORMUZ: CIERRE FACTICIO: Flujo al 8.5%"
   ]
 }
