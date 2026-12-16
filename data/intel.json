@@ -1,19 +1,25 @@
 {
-  "updated_at": "2026-12-15T08:13:50.905418+00:00",
+  "updated_at": "2026-12-16T04:04:00.039062+00:00",
   "market": {
-    "brent_usd": 85.12,
+    "brent_usd": 82.54,
     "brent_chg": 0.0
   },
   "indicators": {
-    "ormuz_flow_pct": 78.2,
-    "vix": 24.61,
+    "ormuz_flow_pct": 80.6,
+    "vix": 25.4,
     "risk_level": "MEDIO",
-    "insurance_spread_pct": 4.2
+    "insurance_spread_pct": 4.4
   },
   "ormuz_status": {
     "summary": "ESTRECHO OPERATIVO"
   },
   "events": [
+    {
+      "timestamp": "15 DEC 2026 · 21:36 UTC",
+      "headline": "WHO’S IN CONTROL OF THE STRAIT OF HORMUZ?",
+      "detail": "Both Iran and the US say they are in charge of the strategic waterway.",
+      "severity": "INFO"
+    },
     {
       "timestamp": "13 DEC 2026 · 20:25 UTC",
       "headline": "HOUTHIS CLAIM ATTACKS ON SAUDI PORT AND OIL PIPELINE (VIDEOS, PHOTOS)",
@@ -46,8 +52,8 @@
     }
   ],
   "ticker_items": [
-    "BRENT: $85.12 (+0.00%)",
-    "VIX: 24.61",
+    "BRENT: $82.54 (+0.00%)",
+    "VIX: 25.4",
     "ORMUZ: ESTRECHO OPERATIVO"
   ]
 }
