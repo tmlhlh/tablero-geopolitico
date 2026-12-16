@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-16T04:04:00.039062+00:00",
+  "updated_at": "2026-12-16T15:45:46.745504+00:00",
   "market": {
-    "brent_usd": 82.54,
+    "brent_usd": 83.87,
     "brent_chg": 0.0
   },
   "indicators": {
-    "ormuz_flow_pct": 80.6,
-    "vix": 25.4,
-    "risk_level": "MEDIO",
-    "insurance_spread_pct": 4.4
+    "ormuz_flow_pct": 8.5,
+    "vix": 24.78,
+    "risk_level": "CRÍTICO",
+    "insurance_spread_pct": 4.2
   },
   "ormuz_status": {
-    "summary": "ESTRECHO OPERATIVO"
+    "summary": "CIERRE FACTICIO: Flujo al 8.5%"
   },
   "events": [
     {
-      "timestamp": "15 DEC 2026 · 21:36 UTC",
-      "headline": "WHO’S IN CONTROL OF THE STRAIT OF HORMUZ?",
-      "detail": "Both Iran and the US say they are in charge of the strategic waterway.",
+      "timestamp": "16 DEC 2026 · 12:36 UTC",
+      "headline": "IRAN SAYS IT HAS BEGUN TO BREAK THE US NAVAL BLOCKADE: WHAT ARE ITS OPTIONS?",
+      "detail": "Top security official says orders issued to armed forces to challenge US blockade amid mounting economic challenges.",
       "severity": "INFO"
     },
     {
@@ -52,8 +52,8 @@
     }
   ],
   "ticker_items": [
-    "BRENT: $82.54 (+0.00%)",
-    "VIX: 25.4",
-    "ORMUZ: ESTRECHO OPERATIVO"
+    "BRENT: $83.87 (+0.00%)",
+    "VIX: 24.78",
+    "ORMUZ: CIERRE FACTICIO: Flujo al 8.5%"
   ]
 }
