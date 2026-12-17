@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-16T22:52:17.116950+00:00",
+  "updated_at": "2026-12-17T02:58:29.263198+00:00",
   "market": {
-    "brent_usd": 84.89,
+    "brent_usd": 86.0,
     "brent_chg": 0.0
   },
   "indicators": {
@@ -15,9 +15,15 @@
   },
   "events": [
     {
-      "timestamp": "16 DEC 2026 · 21:36 UTC",
-      "headline": "ESTUVO 60 HORAS EN UN BARCO HUNDIDO A 30 METROS DE PROFUNDIDAD Y FUE EL ÚNICO SO",
-      "detail": "Harrison Okene permaneció tres días atrapado en una burbuja de aire tras el naufragio del Jascon-4 frente a las costas de Nigeria; su rescate desafió los límites de la supervivencia humana",
+      "timestamp": "17 DEC 2026 · 00:36 UTC",
+      "headline": "FOUR TANKERS BURN NEAR HORMUZ IN SINGLE AFTERNOON – IRAN (VIDEO)",
+      "detail": "The IRGC has announced a “new chapter” in maritime traffic control, while Washington insists the strategic shipping lanes are clear of mines Read Full Article at RT.com",
+      "severity": "CRÍTICO"
+    },
+    {
+      "timestamp": "16 DEC 2026 · 23:57 UTC",
+      "headline": "OIL TANKER SUNK, FOUR CREW MISSING AFTER ATTACK OFF DJIBOUTI",
+      "detail": "UK maritime agency reports 'multiple casualties' but does not say who was behind the attack in the key waterway.",
       "severity": "CRÍTICO"
     },
     {
@@ -43,16 +49,10 @@
       "headline": "IRAN CLOSES HORMUZ TO ALL VESSELS CALLING AT ISRAELI PORTS",
       "detail": "Iran has said that it has barred any vessels docking at Israeli ports from passing through the Strait of Hormuz for two years Read Full Article at RT.com",
       "severity": "INFO"
-    },
-    {
-      "timestamp": "10 DEC 2026 · 11:04 UTC",
-      "headline": "GREECE REFUSES FURTHER ARMS FUNDING FOR UKRAINE – MEDIA",
-      "detail": "Greece is reportedly withholding contributions to the PURL military aid fund due to political fallout from Kiev’s naval drone operations Read Full Article at RT.com",
-      "severity": "INFO"
     }
   ],
   "ticker_items": [
-    "BRENT: $84.89 (+0.00%)",
+    "BRENT: $86.0 (+0.00%)",
     "VIX: 23.77",
     "ORMUZ: CIERRE FACTICIO: Flujo al 8.5%"
   ]
