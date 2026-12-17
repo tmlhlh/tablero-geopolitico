@@ -1,19 +1,31 @@
 {
-  "updated_at": "2026-12-17T16:14:31.214638+00:00",
+  "updated_at": "2026-12-17T20:55:01.517136+00:00",
   "market": {
-    "brent_usd": 87.06,
+    "brent_usd": 87.42,
     "brent_chg": 0.0
   },
   "indicators": {
     "ormuz_flow_pct": 8.5,
-    "vix": 21.19,
+    "vix": 20.24,
     "risk_level": "CRÍTICO",
-    "insurance_spread_pct": 3.0
+    "insurance_spread_pct": 2.6
   },
   "ormuz_status": {
     "summary": "CIERRE FACTICIO: Flujo al 8.5%"
   },
   "events": [
+    {
+      "timestamp": "17 DEC 2026 · 19:44 UTC",
+      "headline": "IRAN ATTACKS MOST TANKERS IN SINGLE DAY SINCE START OF WAR",
+      "detail": "Six ​of the eight tankers struck across the Gulf were carrying crude oil.",
+      "severity": "CRÍTICO"
+    },
+    {
+      "timestamp": "17 DEC 2026 · 15:43 UTC",
+      "headline": "WHAT COULD IRAN’S ‘NEW PHASE’ FOR THE STRAIT OF HORMUZ LOOK LIKE?",
+      "detail": "Iran's 'new phase' hints at a strategic shift in managing maritime tensions in the oil-rich Gulf region.",
+      "severity": "INFO"
+    },
     {
       "timestamp": "17 DEC 2026 · 09:05 UTC",
       "headline": "SAUDI-LINKED TANKER SUNK IN SUSPECTED HOUTHI ATTACK",
@@ -37,23 +49,11 @@
       "headline": "US PILOT MISTAKENLY ‘LOCKED ON’ TO F-16 DOWNED OVER HORMUZ – CNN",
       "detail": "An American pilot locked on to a US F-16 over the Strait of Hormuz, resulting in its destruction, CNN has reported Read Full Article at RT.com",
       "severity": "INFO"
-    },
-    {
-      "timestamp": "11 DEC 2026 · 13:30 UTC",
-      "headline": "MELONI DRAWS ‘RED LINE’ FOR ZELENSKY",
-      "detail": "Italian PM Giorgia Meloni has warned Vladimir Zelensky against dragging Libya into the conflict with Russia after Ukrainian maritime attacks Read Full Article at RT.com",
-      "severity": "CRÍTICO"
-    },
-    {
-      "timestamp": "11 DEC 2026 · 10:25 UTC",
-      "headline": "IRAN CLOSES HORMUZ TO ALL VESSELS CALLING AT ISRAELI PORTS",
-      "detail": "Iran has said that it has barred any vessels docking at Israeli ports from passing through the Strait of Hormuz for two years Read Full Article at RT.com",
-      "severity": "INFO"
     }
   ],
   "ticker_items": [
-    "BRENT: $87.06 (+0.00%)",
-    "VIX: 21.19",
+    "BRENT: $87.42 (+0.00%)",
+    "VIX: 20.24",
     "ORMUZ: CIERRE FACTICIO: Flujo al 8.5%"
   ]
 }
