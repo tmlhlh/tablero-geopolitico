@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-18T06:10:16.209365+00:00",
+  "updated_at": "2026-12-18T13:35:54.317331+00:00",
   "market": {
-    "brent_usd": 87.41,
+    "brent_usd": 87.38,
     "brent_chg": 0.0
   },
   "indicators": {
     "ormuz_flow_pct": 8.5,
-    "vix": 20.38,
+    "vix": 20.81,
     "risk_level": "CRÍTICO",
-    "insurance_spread_pct": 2.7
+    "insurance_spread_pct": 2.8
   },
   "ormuz_status": {
     "summary": "CIERRE FACTICIO: Flujo al 8.5%"
   },
   "events": [
     {
-      "timestamp": "18 DEC 2026 · 00:00 UTC",
-      "headline": "IRAN WAR LIVE: EIGHT OIL TANKERS HIT IN HORMUZ IN RECORD SINGLE-DAY TOLL",
-      "detail": "Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.",
+      "timestamp": "18 DEC 2026 · 10:35 UTC",
+      "headline": "HOW LONG CAN US HOLD OUT IN HORMUZ AS IRAN PUSHES BACK AGAINST BLOCKADE?",
+      "detail": "A surge in tanker strikes and a US aircraft carrier kept at sea raise questions over how long the US can last.",
       "severity": "CRÍTICO"
     },
     {
@@ -52,8 +52,8 @@
     }
   ],
   "ticker_items": [
-    "BRENT: $87.41 (+0.00%)",
-    "VIX: 20.38",
+    "BRENT: $87.38 (+0.00%)",
+    "VIX: 20.81",
     "ORMUZ: CIERRE FACTICIO: Flujo al 8.5%"
   ]
 }
