@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-18T13:35:54.317331+00:00",
+  "updated_at": "2026-12-18T18:36:06.824708+00:00",
   "market": {
-    "brent_usd": 87.38,
+    "brent_usd": 88.15,
     "brent_chg": 0.0
   },
   "indicators": {
     "ormuz_flow_pct": 8.5,
-    "vix": 20.81,
+    "vix": 18.09,
     "risk_level": "CRÍTICO",
-    "insurance_spread_pct": 2.8
+    "insurance_spread_pct": 1.9
   },
   "ormuz_status": {
     "summary": "CIERRE FACTICIO: Flujo al 8.5%"
   },
   "events": [
     {
-      "timestamp": "18 DEC 2026 · 10:35 UTC",
-      "headline": "HOW LONG CAN US HOLD OUT IN HORMUZ AS IRAN PUSHES BACK AGAINST BLOCKADE?",
-      "detail": "A surge in tanker strikes and a US aircraft carrier kept at sea raise questions over how long the US can last.",
-      "severity": "CRÍTICO"
+      "timestamp": "18 DEC 2026 · 13:38 UTC",
+      "headline": "WHY IRAN IS DEMANDING COMPENSATION FROM FIVE ARAB COUNTRIES OVER IRAN WAR",
+      "detail": "Tehran has also warned it will act against any country supporting the US naval blockade of its ports.",
+      "severity": "INFO"
     },
     {
       "timestamp": "17 DEC 2026 · 09:05 UTC",
@@ -43,17 +43,11 @@
       "headline": "US PILOT MISTAKENLY ‘LOCKED ON’ TO F-16 DOWNED OVER HORMUZ – CNN",
       "detail": "An American pilot locked on to a US F-16 over the Strait of Hormuz, resulting in its destruction, CNN has reported Read Full Article at RT.com",
       "severity": "INFO"
-    },
-    {
-      "timestamp": "11 DEC 2026 · 13:30 UTC",
-      "headline": "MELONI DRAWS ‘RED LINE’ FOR ZELENSKY",
-      "detail": "Italian PM Giorgia Meloni has warned Vladimir Zelensky against dragging Libya into the conflict with Russia after Ukrainian maritime attacks Read Full Article at RT.com",
-      "severity": "CRÍTICO"
     }
   ],
   "ticker_items": [
-    "BRENT: $87.38 (+0.00%)",
-    "VIX: 20.81",
+    "BRENT: $88.15 (+0.00%)",
+    "VIX: 18.09",
     "ORMUZ: CIERRE FACTICIO: Flujo al 8.5%"
   ]
 }
