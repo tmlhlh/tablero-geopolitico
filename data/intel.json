@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-17T20:55:01.517136+00:00",
+  "updated_at": "2026-12-18T00:08:48.255376+00:00",
   "market": {
-    "brent_usd": 87.42,
+    "brent_usd": 87.19,
     "brent_chg": 0.0
   },
   "indicators": {
     "ormuz_flow_pct": 8.5,
-    "vix": 20.24,
+    "vix": 20.38,
     "risk_level": "CRÍTICO",
-    "insurance_spread_pct": 2.6
+    "insurance_spread_pct": 2.7
   },
   "ormuz_status": {
     "summary": "CIERRE FACTICIO: Flujo al 8.5%"
   },
   "events": [
     {
+      "timestamp": "17 DEC 2026 · 22:34 UTC",
+      "headline": "ESTUVO 60 HORAS EN UN BARCO HUNDIDO A 30 METROS DE PROFUNDIDAD Y FUE EL ÚNICO SO",
+      "detail": "Harrison Okene permaneció tres días atrapado en una burbuja de aire tras el naufragio del Jascon-4 frente a las costas de Nigeria; su rescate desafió los límites de la supervivencia humana",
+      "severity": "CRÍTICO"
+    },
+    {
       "timestamp": "17 DEC 2026 · 19:44 UTC",
       "headline": "IRAN ATTACKS MOST TANKERS IN SINGLE DAY SINCE START OF WAR",
       "detail": "Six ​of the eight tankers struck across the Gulf were carrying crude oil.",
       "severity": "CRÍTICO"
-    },
-    {
-      "timestamp": "17 DEC 2026 · 15:43 UTC",
-      "headline": "WHAT COULD IRAN’S ‘NEW PHASE’ FOR THE STRAIT OF HORMUZ LOOK LIKE?",
-      "detail": "Iran's 'new phase' hints at a strategic shift in managing maritime tensions in the oil-rich Gulf region.",
-      "severity": "INFO"
     },
     {
       "timestamp": "17 DEC 2026 · 09:05 UTC",
@@ -52,8 +52,8 @@
     }
   ],
   "ticker_items": [
-    "BRENT: $87.42 (+0.00%)",
-    "VIX: 20.24",
+    "BRENT: $87.19 (+0.00%)",
+    "VIX: 20.38",
     "ORMUZ: CIERRE FACTICIO: Flujo al 8.5%"
   ]
 }
