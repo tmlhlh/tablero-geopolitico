@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T22:36:51.415718+00:00",
+  "updated_at": "2026-12-19T01:51:57.933045+00:00",
   "market": {
     "brent_usd": 88.23,
     "brent_chg": 0.0
@@ -14,6 +14,12 @@
     "summary": "CIERRE FACTICIO: Flujo al 8.5%"
   },
   "events": [
+    {
+      "timestamp": "18 DEC 2026 · 23:24 UTC",
+      "headline": "DRONES HIT THREE SHIPS OFF ROMANIA, LEAVING ONE CAPTAIN MISSING",
+      "detail": "Attacks take place in two waves near the Romanian port of Sulina, close to the Ukrainian border.",
+      "severity": "CRÍTICO"
+    },
     {
       "timestamp": "17 DEC 2026 · 09:05 UTC",
       "headline": "SAUDI-LINKED TANKER SUNK IN SUSPECTED HOUTHI ATTACK",
