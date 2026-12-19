@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T07:23:35.238390+00:00",
+  "updated_at": "2026-12-19T13:48:15.270015+00:00",
   "market": {
     "brent_usd": 87.8,
     "brent_chg": 0.0
@@ -15,10 +15,16 @@
   },
   "events": [
     {
-      "timestamp": "18 DEC 2026 · 23:24 UTC",
-      "headline": "DRONES HIT THREE SHIPS OFF ROMANIA, LEAVING ONE CAPTAIN MISSING",
-      "detail": "Attacks take place in two waves near the Romanian port of Sulina, close to the Ukrainian border.",
-      "severity": "CRÍTICO"
+      "timestamp": "19 DEC 2026 · 13:29 UTC",
+      "headline": "IRAN TARGETS SHIP-TO-SHIP TRANSFERS – CAN IT DRIVE DOWN HORMUZ SHIPPING?",
+      "detail": "The IRGC says tankers swapping cargo at sea will be watched 'with greater sensitivity and seriousness'.",
+      "severity": "INFO"
+    },
+    {
+      "timestamp": "19 DEC 2026 · 11:45 UTC",
+      "headline": "RUMANIA ACUSA A RUSIA DE ATACAR TRES BUQUES EN EL MAR NEGRO CON DRONES LANZADOS ",
+      "detail": "Los barcos, con bandera de Panamá, Togo y Chipre, habían zarpado de Turquía y se dirigían a puertos ucranios y rumanos",
+      "severity": "INFO"
     },
     {
       "timestamp": "17 DEC 2026 · 09:05 UTC",
