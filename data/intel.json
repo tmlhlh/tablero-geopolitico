@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T05:51:49.271525+00:00",
+  "updated_at": "2026-12-20T11:33:57.015027+00:00",
   "market": {
     "brent_usd": 87.8,
     "brent_chg": 0.0
@@ -15,22 +15,10 @@
   },
   "events": [
     {
-      "timestamp": "20 DEC 2026 · 00:00 UTC",
-      "headline": "IRAN WAR LIVE: RUBIO SAYS NO CLOSER TO ENDING CONFLICT, HORMUZ FLOWS AT 80%",
-      "detail": "Rubio's comments come as Iran warns of a 'greater risk' to US troops if fighting resumes.",
-      "severity": "INFO"
-    },
-    {
-      "timestamp": "19 DEC 2026 · 21:10 UTC",
-      "headline": "THREE SURVIVORS RESCUED AFTER US BOAT STRIKE IN PACIFIC",
-      "detail": "Three survivors rescued after US military strike on vessel allegedly linked to drug trafficking in Pacific waters.",
+      "timestamp": "20 DEC 2026 · 09:24 UTC",
+      "headline": "SAUDI-LED COALITION SAYS HOUTHI DRONE HITS JEDDAH GAS FACILITY",
+      "detail": "Khazeen gas company attacked hours after Houthis warned they would target Saudi Red Sea ports.",
       "severity": "CRÍTICO"
-    },
-    {
-      "timestamp": "19 DEC 2026 · 11:45 UTC",
-      "headline": "RUMANIA ACUSA A RUSIA DE ATACAR TRES BUQUES EN EL MAR NEGRO CON DRONES LANZADOS ",
-      "detail": "Los barcos, con bandera de Panamá, Togo y Chipre, habían zarpado de Turquía y se dirigían a puertos ucranios y rumanos",
-      "severity": "INFO"
     },
     {
       "timestamp": "17 DEC 2026 · 09:05 UTC",
