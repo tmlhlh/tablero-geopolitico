@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T21:51:22.323688+00:00",
+  "updated_at": "2026-12-20T00:24:43.447720+00:00",
   "market": {
     "brent_usd": 87.8,
     "brent_chg": 0.0
@@ -33,12 +33,6 @@
       "severity": "CRÍTICO"
     },
     {
-      "timestamp": "19 DEC 2026 · 13:29 UTC",
-      "headline": "IRAN TARGETS SHIP-TO-SHIP TRANSFERS – CAN IT DRIVE DOWN HORMUZ SHIPPING?",
-      "detail": "The IRGC says tankers swapping cargo at sea will be watched 'with greater sensitivity and seriousness'.",
-      "severity": "INFO"
-    },
-    {
       "timestamp": "19 DEC 2026 · 11:45 UTC",
       "headline": "RUMANIA ACUSA A RUSIA DE ATACAR TRES BUQUES EN EL MAR NEGRO CON DRONES LANZADOS ",
       "detail": "Los barcos, con bandera de Panamá, Togo y Chipre, habían zarpado de Turquía y se dirigían a puertos ucranios y rumanos",
@@ -48,6 +42,12 @@
       "timestamp": "17 DEC 2026 · 09:05 UTC",
       "headline": "SAUDI-LINKED TANKER SUNK IN SUSPECTED HOUTHI ATTACK",
       "detail": "A Saudi-linked oil tanker sank off Djibouti in a suspected Houthi attack amid escalating hostilities between the Yemeni group and Riyadh Read Full Article at RT.com",
+      "severity": "CRÍTICO"
+    },
+    {
+      "timestamp": "17 DEC 2026 · 00:36 UTC",
+      "headline": "FOUR TANKERS BURN NEAR HORMUZ IN SINGLE AFTERNOON – IRAN (VIDEO)",
+      "detail": "The IRGC announced a “new chapter” in maritime traffic control, while the US insists that the strategic shipping lanes are clear of mines Read Full Article at RT.com",
       "severity": "CRÍTICO"
     }
   ],
