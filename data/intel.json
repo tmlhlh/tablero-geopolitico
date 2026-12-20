@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T00:24:43.447720+00:00",
+  "updated_at": "2026-12-20T05:51:49.271525+00:00",
   "market": {
     "brent_usd": 87.8,
     "brent_chg": 0.0
@@ -15,21 +15,15 @@
   },
   "events": [
     {
-      "timestamp": "19 DEC 2026 · 21:10 UTC",
-      "headline": "THREE SURVIVORS RESCUED AFTER US BOAT STRIKE IN PACIFIC",
-      "detail": "Three survivors rescued after US military strike on vessel allegedly linked to drug trafficking in Pacific waters.",
-      "severity": "CRÍTICO"
-    },
-    {
-      "timestamp": "19 DEC 2026 · 20:41 UTC",
-      "headline": "RUMANIA ACUSA A RUSIA POR ATACAR TRES BUQUES MERCANTES EN EL MAR NEGRO EN UNA ES",
-      "detail": "El presidente rumano aseguró tener pruebas de que los drones eran de las fuerzas rusas, en otro episodio de la intimidación de Moscú a los países de la zona",
+      "timestamp": "20 DEC 2026 · 00:00 UTC",
+      "headline": "IRAN WAR LIVE: RUBIO SAYS NO CLOSER TO ENDING CONFLICT, HORMUZ FLOWS AT 80%",
+      "detail": "Rubio's comments come as Iran warns of a 'greater risk' to US troops if fighting resumes.",
       "severity": "INFO"
     },
     {
-      "timestamp": "19 DEC 2026 · 20:02 UTC",
-      "headline": "HOUTHIS CLAIM STRIKES ON SAUDI POWER STATIONS, URGE PORT EVACUATIONS",
-      "detail": "Houthi-run media blames Saudi Arabia for deadly strikes on Yemen’s capital as fighting intensifies.",
+      "timestamp": "19 DEC 2026 · 21:10 UTC",
+      "headline": "THREE SURVIVORS RESCUED AFTER US BOAT STRIKE IN PACIFIC",
+      "detail": "Three survivors rescued after US military strike on vessel allegedly linked to drug trafficking in Pacific waters.",
       "severity": "CRÍTICO"
     },
     {
@@ -48,6 +42,12 @@
       "timestamp": "17 DEC 2026 · 00:36 UTC",
       "headline": "FOUR TANKERS BURN NEAR HORMUZ IN SINGLE AFTERNOON – IRAN (VIDEO)",
       "detail": "The IRGC announced a “new chapter” in maritime traffic control, while the US insists that the strategic shipping lanes are clear of mines Read Full Article at RT.com",
+      "severity": "CRÍTICO"
+    },
+    {
+      "timestamp": "13 DEC 2026 · 20:25 UTC",
+      "headline": "HOUTHIS CLAIM ATTACKS ON SAUDI PORT AND OIL PIPELINE (VIDEOS, PHOTOS)",
+      "detail": "Yemen’s Houthis said they struck five targets in Saudi Arabia, including Jeddah port and the kingdom’s East-West oil pipeline Read Full Article at RT.com",
       "severity": "CRÍTICO"
     }
   ],
