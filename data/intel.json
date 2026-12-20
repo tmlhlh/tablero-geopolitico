@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T11:33:57.015027+00:00",
+  "updated_at": "2026-12-20T16:45:06.437827+00:00",
   "market": {
     "brent_usd": 87.8,
     "brent_chg": 0.0
@@ -15,10 +15,10 @@
   },
   "events": [
     {
-      "timestamp": "20 DEC 2026 · 09:24 UTC",
-      "headline": "SAUDI-LED COALITION SAYS HOUTHI DRONE HITS JEDDAH GAS FACILITY",
-      "detail": "Khazeen gas company attacked hours after Houthis warned they would target Saudi Red Sea ports.",
-      "severity": "CRÍTICO"
+      "timestamp": "20 DEC 2026 · 12:52 UTC",
+      "headline": "IRAN READY TO USE FORCE TO LIFT US BLOCKADE – COMMANDER",
+      "detail": "Tehran will use force if the US doesn’t lift the naval blockade of its ports, a high-ranking Iranian general has said Read Full Article at RT.com",
+      "severity": "INFO"
     },
     {
       "timestamp": "17 DEC 2026 · 09:05 UTC",
