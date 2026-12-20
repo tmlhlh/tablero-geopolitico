@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T16:45:06.437827+00:00",
+  "updated_at": "2026-12-20T20:25:14.293917+00:00",
   "market": {
     "brent_usd": 87.8,
     "brent_chg": 0.0
@@ -14,6 +14,12 @@
     "summary": "CIERRE FACTICIO: Flujo al 8.5%"
   },
   "events": [
+    {
+      "timestamp": "20 DEC 2026 · 16:46 UTC",
+      "headline": "RUSSIA-UKRAINE WAR SPILLOVER: WHY SHIP ATTACKS ARE SURGING IN THE BLACK SEA",
+      "detail": "More than 170 attacks on commercial shipping have been reported in Black Sea and Sea of Azov since July.",
+      "severity": "CRÍTICO"
+    },
     {
       "timestamp": "20 DEC 2026 · 12:52 UTC",
       "headline": "IRAN READY TO USE FORCE TO LIFT US BLOCKADE – COMMANDER",
