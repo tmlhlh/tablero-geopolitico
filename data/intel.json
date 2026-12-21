@@ -1,19 +1,25 @@
 {
-  "updated_at": "2026-12-21T00:07:43.481719+00:00",
+  "updated_at": "2026-12-21T06:48:34.924256+00:00",
   "market": {
-    "brent_usd": 88.29,
+    "brent_usd": 87.86,
     "brent_chg": 0.0
   },
   "indicators": {
-    "ormuz_flow_pct": 8.5,
+    "ormuz_flow_pct": 7.8,
     "vix": 17.39,
     "risk_level": "CRÍTICO",
     "insurance_spread_pct": 1.6
   },
   "ormuz_status": {
-    "summary": "CIERRE FACTICIO: Flujo al 8.5%"
+    "summary": "CIERRE FACTICIO: Flujo al 7.8%"
   },
   "events": [
+    {
+      "timestamp": "21 DEC 2026 · 04:30 UTC",
+      "headline": "IRÁN SE BUSCA LAS VUELTAS PARA BURLAR EL BLOQUEO ECONÓMICO ESTADOUNIDENSE",
+      "detail": "Pese a la sequía de sus petroleros en Ormuz, la República Islámica ha encontrado pequeñas vías de escape para sus combustibles y compensa la merma con peajes",
+      "severity": "INFO"
+    },
     {
       "timestamp": "21 DEC 2026 · 00:05 UTC",
       "headline": "HOUTHIS CLAIM STRIKES ON SAUDI PORTS, OIL PIPELINE",
@@ -21,9 +27,9 @@
       "severity": "CRÍTICO"
     },
     {
-      "timestamp": "20 DEC 2026 · 16:46 UTC",
-      "headline": "RUSSIA-UKRAINE WAR SPILLOVER: WHY SHIP ATTACKS ARE SURGING IN THE BLACK SEA",
-      "detail": "More than 170 attacks on commercial shipping have been reported in Black Sea and Sea of Azov since July.",
+      "timestamp": "21 DEC 2026 · 00:00 UTC",
+      "headline": "IRAN WAR LIVE: ARAGHCHI SAYS IRANIANS WILL NOT KNEEL DESPITE US SANCTIONS",
+      "detail": "Top diplomat's comments come as Iranian forces said two more tankers had hit mines and caught fire in Hormuz Strait.",
       "severity": "CRÍTICO"
     },
     {
@@ -43,17 +49,11 @@
       "headline": "FOUR TANKERS BURN NEAR HORMUZ IN SINGLE AFTERNOON – IRAN (VIDEO)",
       "detail": "The IRGC announced a “new chapter” in maritime traffic control, while the US insists that the strategic shipping lanes are clear of mines Read Full Article at RT.com",
       "severity": "CRÍTICO"
-    },
-    {
-      "timestamp": "13 DEC 2026 · 20:25 UTC",
-      "headline": "HOUTHIS CLAIM ATTACKS ON SAUDI PORT AND OIL PIPELINE (VIDEOS, PHOTOS)",
-      "detail": "Yemen’s Houthis said they struck five targets in Saudi Arabia, including Jeddah port and the kingdom’s East-West oil pipeline Read Full Article at RT.com",
-      "severity": "CRÍTICO"
     }
   ],
   "ticker_items": [
-    "BRENT: $88.29 (+0.00%)",
+    "BRENT: $87.86 (+0.00%)",
     "VIX: 17.39",
-    "ORMUZ: CIERRE FACTICIO: Flujo al 8.5%"
+    "ORMUZ: CIERRE FACTICIO: Flujo al 7.8%"
   ]
 }
