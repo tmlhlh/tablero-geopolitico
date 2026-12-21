@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-21T06:48:34.924256+00:00",
+  "updated_at": "2026-12-21T16:34:10.536377+00:00",
   "market": {
-    "brent_usd": 87.86,
+    "brent_usd": 87.82,
     "brent_chg": 0.0
   },
   "indicators": {
-    "ormuz_flow_pct": 7.8,
-    "vix": 17.39,
+    "ormuz_flow_pct": 8.5,
+    "vix": 17.54,
     "risk_level": "CRÍTICO",
-    "insurance_spread_pct": 1.6
+    "insurance_spread_pct": 1.7
   },
   "ormuz_status": {
-    "summary": "CIERRE FACTICIO: Flujo al 7.8%"
+    "summary": "CIERRE FACTICIO: Flujo al 8.5%"
   },
   "events": [
     {
@@ -24,12 +24,6 @@
       "timestamp": "21 DEC 2026 · 00:05 UTC",
       "headline": "HOUTHIS CLAIM STRIKES ON SAUDI PORTS, OIL PIPELINE",
       "detail": "Yemen’s Houthis have claimed to have targeted two Saudi ports and an oil pipeline in retaliation for Riyadh’s strike on the Ras Isa port Read Full Article at RT.com",
-      "severity": "CRÍTICO"
-    },
-    {
-      "timestamp": "21 DEC 2026 · 00:00 UTC",
-      "headline": "IRAN WAR LIVE: ARAGHCHI SAYS IRANIANS WILL NOT KNEEL DESPITE US SANCTIONS",
-      "detail": "Top diplomat's comments come as Iranian forces said two more tankers had hit mines and caught fire in Hormuz Strait.",
       "severity": "CRÍTICO"
     },
     {
@@ -52,8 +46,8 @@
     }
   ],
   "ticker_items": [
-    "BRENT: $87.86 (+0.00%)",
-    "VIX: 17.39",
-    "ORMUZ: CIERRE FACTICIO: Flujo al 7.8%"
+    "BRENT: $87.82 (+0.00%)",
+    "VIX: 17.54",
+    "ORMUZ: CIERRE FACTICIO: Flujo al 8.5%"
   ]
 }
