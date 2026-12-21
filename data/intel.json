@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-21T16:34:10.536377+00:00",
+  "updated_at": "2026-12-21T23:25:38.291395+00:00",
   "market": {
-    "brent_usd": 87.82,
+    "brent_usd": 88.71,
     "brent_chg": 0.0
   },
   "indicators": {
     "ormuz_flow_pct": 8.5,
-    "vix": 17.54,
+    "vix": 17.0,
     "risk_level": "CRÍTICO",
-    "insurance_spread_pct": 1.7
+    "insurance_spread_pct": 1.5
   },
   "ormuz_status": {
     "summary": "CIERRE FACTICIO: Flujo al 8.5%"
@@ -46,8 +46,8 @@
     }
   ],
   "ticker_items": [
-    "BRENT: $87.82 (+0.00%)",
-    "VIX: 17.54",
+    "BRENT: $88.71 (+0.00%)",
+    "VIX: 17.0",
     "ORMUZ: CIERRE FACTICIO: Flujo al 8.5%"
   ]
 }
