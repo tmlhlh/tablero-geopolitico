@@ -1,19 +1,25 @@
 {
-  "updated_at": "2026-12-23T14:42:38.992129+00:00",
+  "updated_at": "2026-12-23T20:25:31.491600+00:00",
   "market": {
-    "brent_usd": 88.21,
+    "brent_usd": 88.56,
     "brent_chg": 0.0
   },
   "indicators": {
     "ormuz_flow_pct": 8.5,
-    "vix": 17.36,
+    "vix": 15.88,
     "risk_level": "CRÍTICO",
-    "insurance_spread_pct": 1.6
+    "insurance_spread_pct": 1.1
   },
   "ormuz_status": {
     "summary": "CIERRE FACTICIO: Flujo al 8.5%"
   },
   "events": [
+    {
+      "timestamp": "23 DEC 2026 · 19:50 UTC",
+      "headline": "DRONE ATTACKS TARGET THREE OIL TANKERS NEAR BASRA, IRAQ HALTS OIL EXPORTS",
+      "detail": "A security official tells Al Jazeera Iraq is unable to export oil as drone attacks escalate near the port of Basra.",
+      "severity": "CRÍTICO"
+    },
     {
       "timestamp": "21 DEC 2026 · 00:05 UTC",
       "headline": "HOUTHIS CLAIM STRIKES ON SAUDI PORTS, OIL PIPELINE",
@@ -40,8 +46,8 @@
     }
   ],
   "ticker_items": [
-    "BRENT: $88.21 (+0.00%)",
-    "VIX: 17.36",
+    "BRENT: $88.56 (+0.00%)",
+    "VIX: 15.88",
     "ORMUZ: CIERRE FACTICIO: Flujo al 8.5%"
   ]
 }
