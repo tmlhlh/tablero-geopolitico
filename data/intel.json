@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-24T01:07:04.288657+00:00",
+  "updated_at": "2026-12-24T08:14:12.781183+00:00",
   "market": {
-    "brent_usd": 88.27,
+    "brent_usd": 87.86,
     "brent_chg": 0.0
   },
   "indicators": {
@@ -14,18 +14,6 @@
     "summary": "CIERRE FACTICIO: Flujo al 8.5%"
   },
   "events": [
-    {
-      "timestamp": "24 DEC 2026 · 00:00 UTC",
-      "headline": "IRAN WAR LIVE: HOUTHI DRONES TARGET RIYADH; 4 TANKERS ABLAZE IN HORMUZ",
-      "detail": "Saudi-led coalition downs four Houthi drones launched at Riyadh as Iran says four oil tankers hit sea mines in Hormuz.",
-      "severity": "CRÍTICO"
-    },
-    {
-      "timestamp": "23 DEC 2026 · 19:50 UTC",
-      "headline": "DRONE ATTACKS TARGET THREE OIL TANKERS NEAR BASRA, IRAQ HALTS OIL EXPORTS",
-      "detail": "A security official tells Al Jazeera Iraq is unable to export oil as drone attacks escalate near the port of Basra.",
-      "severity": "CRÍTICO"
-    },
     {
       "timestamp": "21 DEC 2026 · 00:05 UTC",
       "headline": "HOUTHIS CLAIM STRIKES ON SAUDI PORTS, OIL PIPELINE",
@@ -52,7 +40,7 @@
     }
   ],
   "ticker_items": [
-    "BRENT: $88.27 (+0.00%)",
+    "BRENT: $87.86 (+0.00%)",
     "VIX: 15.68",
     "ORMUZ: CIERRE FACTICIO: Flujo al 8.5%"
   ]
