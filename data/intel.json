@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T17:00:20.401665+00:00",
+  "updated_at": "2026-12-25T21:54:38.343847+00:00",
   "market": {
     "brent_usd": 88.22,
     "brent_chg": 0.0
@@ -15,9 +15,21 @@
   },
   "events": [
     {
-      "timestamp": "25 DEC 2026 · 14:28 UTC",
+      "timestamp": "25 DEC 2026 · 19:45 UTC",
       "headline": "HORROR EN PUNTA DEL ESTE: UNA BALACERA EN LA RAMBLA DEJÓ UN MUERTO Y DOS HERIDOS",
       "detail": "El ataque ocurrió a la salida de los boliches del puerto durante los festejos de Navidad; la víctima tenía 24 años y recibió dos disparos en la espalda; hay dos detenidos",
+      "severity": "CRÍTICO"
+    },
+    {
+      "timestamp": "25 DEC 2026 · 18:18 UTC",
+      "headline": "HOW IS IRAN EXPORTING OIL DESPITE THE US NAVAL BLOCKADE?",
+      "detail": "US asserts naval blockade halts Iran's crude exports, while Tehran explores unofficial routes and diversifies exports.",
+      "severity": "INFO"
+    },
+    {
+      "timestamp": "25 DEC 2026 · 17:51 UTC",
+      "headline": "AIR STRIKE HITS YEMEN FUEL PORT AS HOUTHIS CLAIM GAINS IN TAIZ",
+      "detail": "Houthi media report two dead in the Ras Isa attack as thousands of families flee fighting in southwestern Yemen.",
       "severity": "CRÍTICO"
     },
     {
@@ -36,12 +48,6 @@
       "timestamp": "17 DEC 2026 · 09:05 UTC",
       "headline": "SAUDI-LINKED TANKER SUNK IN SUSPECTED HOUTHI ATTACK",
       "detail": "A Saudi-linked oil tanker sank off Djibouti in a suspected Houthi attack amid escalating hostilities between the Yemeni group and Riyadh Read Full Article at RT.com",
-      "severity": "CRÍTICO"
-    },
-    {
-      "timestamp": "17 DEC 2026 · 00:36 UTC",
-      "headline": "FOUR TANKERS BURN NEAR HORMUZ IN SINGLE AFTERNOON – IRAN (VIDEO)",
-      "detail": "The IRGC announced a “new chapter” in maritime traffic control, while the US insists that the strategic shipping lanes are clear of mines Read Full Article at RT.com",
       "severity": "CRÍTICO"
     }
   ],
