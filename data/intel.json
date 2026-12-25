@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T21:48:02.026713+00:00",
+  "updated_at": "2026-12-25T02:06:43.677363+00:00",
   "market": {
     "brent_usd": 88.22,
     "brent_chg": 0.0
@@ -15,9 +15,9 @@
   },
   "events": [
     {
-      "timestamp": "24 DEC 2026 · 16:04 UTC",
-      "headline": "TWO INDIAN CREW MISSING AFTER TANKERS STRUCK OFF OMAN COAST",
-      "detail": "Iran's military officials say at least three tankers struck naval mines in the Strait of Hormuz on Thursday.",
+      "timestamp": "25 DEC 2026 · 00:00 UTC",
+      "headline": "IRAN WAR LIVE: US SAYS IRAN ‘LYING’ ABOUT TANKERS HITTING MINES IN HORMUZ",
+      "detail": "Iran says 14 tankers have hit mines near the Strait of Hormuz in two days, but the US calls the reports false.",
       "severity": "CRÍTICO"
     },
     {
