@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T09:50:24.164288+00:00",
+  "updated_at": "2026-12-25T17:00:20.401665+00:00",
   "market": {
     "brent_usd": 88.22,
     "brent_chg": 0.0
@@ -14,6 +14,12 @@
     "summary": "CIERRE FACTICIO: Flujo al 8.5%"
   },
   "events": [
+    {
+      "timestamp": "25 DEC 2026 · 14:28 UTC",
+      "headline": "HORROR EN PUNTA DEL ESTE: UNA BALACERA EN LA RAMBLA DEJÓ UN MUERTO Y DOS HERIDOS",
+      "detail": "El ataque ocurrió a la salida de los boliches del puerto durante los festejos de Navidad; la víctima tenía 24 años y recibió dos disparos en la espalda; hay dos detenidos",
+      "severity": "CRÍTICO"
+    },
     {
       "timestamp": "21 DEC 2026 · 00:05 UTC",
       "headline": "HOUTHIS CLAIM STRIKES ON SAUDI PORTS, OIL PIPELINE",
