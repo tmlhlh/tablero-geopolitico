@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T15:29:54.689548+00:00",
+  "updated_at": "2026-12-26T19:54:18.268935+00:00",
   "market": {
     "brent_usd": 88.22,
     "brent_chg": 0.0
@@ -14,6 +14,12 @@
     "summary": "CIERRE FACTICIO: Flujo al 8.5%"
   },
   "events": [
+    {
+      "timestamp": "26 DEC 2026 · 16:55 UTC",
+      "headline": "IRAN SAYS OIL TANKER ABLAZE AFTER SEA MINE COLLISION IN HORMUZ",
+      "detail": "An oil tanker caught fire after hitting a naval mine in the Strait of Hormuz, Iran’s navy said.",
+      "severity": "CRÍTICO"
+    },
     {
       "timestamp": "26 DEC 2026 · 04:30 UTC",
       "headline": "ARABIA SAUDÍ SUFRE LA MAYOR SACUDIDA ECONÓMICA EN UN LUSTRO POR ORMUZ Y LOS ATAQ",
