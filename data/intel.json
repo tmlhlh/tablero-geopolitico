@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T11:34:00.461444+00:00",
+  "updated_at": "2026-12-27T17:44:56.800916+00:00",
   "market": {
     "brent_usd": 87.94,
     "brent_chg": 0.0
@@ -15,9 +15,9 @@
   },
   "events": [
     {
-      "timestamp": "27 DEC 2026 · 02:44 UTC",
-      "headline": "UN BUQUE DE GUERRA, AVIONES MILITARES Y DESVÍOS DE VUELOS A MIAMI: LOS MOVIMIENT",
-      "detail": "El Pentágono no explicó el envío de al menos 16 aviones a Florida ni la presencia del navío frente a la isla; crecen las especulaciones sobre una posible acción militar de Washington en la isla",
+      "timestamp": "27 DEC 2026 · 15:06 UTC",
+      "headline": "SAILORS KILLED AND OIL SPILLS MOUNT AS IRAN WAR ENGULFS HORMUZ",
+      "detail": "Al Jazeera’s Malik Traina reports from a boat in the Strait of Hormuz as vessels come under attack.",
       "severity": "CRÍTICO"
     },
     {
