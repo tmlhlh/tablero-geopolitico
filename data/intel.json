@@ -1,23 +1,29 @@
 {
-  "updated_at": "2026-12-28T01:55:36.042360+00:00",
+  "updated_at": "2026-12-28T09:18:31.749871+00:00",
   "market": {
-    "brent_usd": 87.7,
+    "brent_usd": 88.53,
     "brent_chg": 0.0
   },
   "indicators": {
     "ormuz_flow_pct": 8.5,
-    "vix": 14.82,
+    "vix": 17.1,
     "risk_level": "CRÍTICO",
-    "insurance_spread_pct": 0.8
+    "insurance_spread_pct": 1.5
   },
   "ormuz_status": {
     "summary": "CIERRE FACTICIO: Flujo al 8.5%"
   },
   "events": [
     {
-      "timestamp": "26 DEC 2026 · 04:30 UTC",
-      "headline": "ARABIA SAUDÍ SUFRE LA MAYOR SACUDIDA ECONÓMICA EN UN LUSTRO POR ORMUZ Y LOS ATAQ",
-      "detail": "La economía caerá de forma notable este año y el régimen ve cómo sus sueños megalómanos se recortan, se posponen o incluso se abandonan",
+      "timestamp": "28 DEC 2026 · 07:15 UTC",
+      "headline": "US STRIKES CUBA LIVE: TRUMP ANNOUNCES HAVANA PORT ATTACKS",
+      "detail": "US President Donald Trump has said the United States launched a strike against Cuba.",
+      "severity": "CRÍTICO"
+    },
+    {
+      "timestamp": "28 DEC 2026 · 07:14 UTC",
+      "headline": "TRUMP SAYS US LAUNCHED STRIKE AGAINST CUBA",
+      "detail": "US president says attack destroyed a military facility and a naval shipyard in Cuba's capital, Havana.",
       "severity": "CRÍTICO"
     },
     {
@@ -34,8 +40,8 @@
     }
   ],
   "ticker_items": [
-    "BRENT: $87.7 (+0.00%)",
-    "VIX: 14.82",
+    "BRENT: $88.53 (+0.00%)",
+    "VIX: 17.1",
     "ORMUZ: CIERRE FACTICIO: Flujo al 8.5%"
   ]
 }
