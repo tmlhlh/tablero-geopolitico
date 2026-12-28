@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-27T21:51:06.608476+00:00",
+  "updated_at": "2026-12-28T01:55:36.042360+00:00",
   "market": {
-    "brent_usd": 87.94,
+    "brent_usd": 87.7,
     "brent_chg": 0.0
   },
   "indicators": {
@@ -14,12 +14,6 @@
     "summary": "CIERRE FACTICIO: Flujo al 8.5%"
   },
   "events": [
-    {
-      "timestamp": "27 DEC 2026 · 15:06 UTC",
-      "headline": "SAILORS KILLED AND OIL SPILLS MOUNT AS IRAN WAR ENGULFS HORMUZ",
-      "detail": "Al Jazeera’s Malik Traina reports from a boat in the Strait of Hormuz as vessels come under attack.",
-      "severity": "CRÍTICO"
-    },
     {
       "timestamp": "26 DEC 2026 · 04:30 UTC",
       "headline": "ARABIA SAUDÍ SUFRE LA MAYOR SACUDIDA ECONÓMICA EN UN LUSTRO POR ORMUZ Y LOS ATAQ",
@@ -40,7 +34,7 @@
     }
   ],
   "ticker_items": [
-    "BRENT: $87.94 (+0.00%)",
+    "BRENT: $87.7 (+0.00%)",
     "VIX: 14.82",
     "ORMUZ: CIERRE FACTICIO: Flujo al 8.5%"
   ]
