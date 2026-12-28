@@ -1,47 +1,47 @@
 {
-  "updated_at": "2026-12-28T09:18:31.749871+00:00",
+  "updated_at": "2026-12-28T20:35:36.013982+00:00",
   "market": {
-    "brent_usd": 88.53,
+    "brent_usd": 88.36,
     "brent_chg": 0.0
   },
   "indicators": {
-    "ormuz_flow_pct": 8.5,
-    "vix": 17.1,
-    "risk_level": "CRÍTICO",
-    "insurance_spread_pct": 1.5
+    "ormuz_flow_pct": 43.0,
+    "vix": 15.55,
+    "risk_level": "MEDIO",
+    "insurance_spread_pct": 1.0
   },
   "ormuz_status": {
-    "summary": "CIERRE FACTICIO: Flujo al 8.5%"
+    "summary": "DISRUPCIÓN SEVERA"
   },
   "events": [
     {
-      "timestamp": "28 DEC 2026 · 07:15 UTC",
-      "headline": "US STRIKES CUBA LIVE: TRUMP ANNOUNCES HAVANA PORT ATTACKS",
-      "detail": "US President Donald Trump has said the United States launched a strike against Cuba.",
+      "timestamp": "28 DEC 2026 · 18:20 UTC",
+      "headline": "DAMAGE AND DESTRUCTION AT CUBAN SITE AFTER US STRIKES",
+      "detail": "Soldiers inspect damage at a Havana military facility after US strikes hit a Cuban naval shipyard.",
       "severity": "CRÍTICO"
     },
     {
-      "timestamp": "28 DEC 2026 · 07:14 UTC",
-      "headline": "TRUMP SAYS US LAUNCHED STRIKE AGAINST CUBA",
-      "detail": "US president says attack destroyed a military facility and a naval shipyard in Cuba's capital, Havana.",
-      "severity": "CRÍTICO"
-    },
-    {
-      "timestamp": "21 DEC 2026 · 00:05 UTC",
-      "headline": "HOUTHIS CLAIM STRIKES ON SAUDI PORTS, OIL PIPELINE",
-      "detail": "Yemen’s Houthis have claimed to have targeted two Saudi ports and an oil pipeline in retaliation for Riyadh’s strike on the Ras Isa port Read Full Article at RT.com",
-      "severity": "CRÍTICO"
-    },
-    {
-      "timestamp": "20 DEC 2026 · 12:52 UTC",
-      "headline": "IRAN READY TO USE FORCE TO LIFT US BLOCKADE – COMMANDER",
-      "detail": "Tehran will use force if the US doesn’t lift the naval blockade of its ports, a high-ranking Iranian general has said Read Full Article at RT.com",
+      "timestamp": "28 DEC 2026 · 16:45 UTC",
+      "headline": "AL JAZEERA VISITS A CAFE OVERLOOKING THE BATTLE FOR HORMUZ",
+      "detail": "Al Jazeera’s Malik Traina visits a cafe where tourists are flocking for a front-row seat of the Strait of Hormuz.",
       "severity": "INFO"
+    },
+    {
+      "timestamp": "28 DEC 2026 · 13:42 UTC",
+      "headline": "ANÁLISIS DEL ARSENAL POR EL QUE ESTADOS UNIDOS HA ATACADO A CUBA: UN DRON NAVAL ",
+      "detail": "Las fotografías difundidas hasta el momento por la Administración estadounidense muestran vehículos aéreos fáciles de interceptar y una pequeña flota de embarcaciones de ataque en una fase inicial de ",
+      "severity": "CRÍTICO"
+    },
+    {
+      "timestamp": "28 DEC 2026 · 12:33 UTC",
+      "headline": "LOS MAPAS Y GRÁFICOS CLAVE DEL ATAQUE DE EE UU CONTRA LOS PRESUNTOS DRONES EN CU",
+      "detail": "Donald Trump ha asegurado este lunes que las fuerzas estadounidenses han bombardeado un arsenal de drones en el puerto de La Habana",
+      "severity": "CRÍTICO"
     }
   ],
   "ticker_items": [
-    "BRENT: $88.53 (+0.00%)",
-    "VIX: 17.1",
-    "ORMUZ: CIERRE FACTICIO: Flujo al 8.5%"
+    "BRENT: $88.36 (+0.00%)",
+    "VIX: 15.55",
+    "ORMUZ: DISRUPCIÓN SEVERA"
   ]
 }
