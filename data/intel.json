@@ -1,29 +1,35 @@
 {
-  "updated_at": "2026-12-29T03:27:01.864804+00:00",
+  "updated_at": "2026-12-29T11:58:32.090633+00:00",
   "market": {
-    "brent_usd": 88.98,
+    "brent_usd": 88.28,
     "brent_chg": 0.0
   },
   "indicators": {
-    "ormuz_flow_pct": 56.2,
-    "vix": 15.43,
+    "ormuz_flow_pct": 86.0,
+    "vix": 15.99,
     "risk_level": "MEDIO",
-    "insurance_spread_pct": 1.0
+    "insurance_spread_pct": 1.1
   },
   "ormuz_status": {
     "summary": "ESTRECHO OPERATIVO"
   },
   "events": [
     {
+      "timestamp": "29 DEC 2026 · 06:37 UTC",
+      "headline": "QATARI GAS CARRIER STRUCK BY UNIDENTIFIED OBJECTS IN STRAIT OF HORMUZ",
+      "detail": "Nakilat reports no crew injuries after the Bu Samra gas carrier is hit in the Strait of Hormuz.",
+      "severity": "INFO"
+    },
+    {
+      "timestamp": "29 DEC 2026 · 05:45 UTC",
+      "headline": "IRAN WAR LIVE: ARAGHCHI CALLS US A THREAT TO GLOBAL PEACE; HORMUZ SHIPS HIT",
+      "detail": "Iran's Foreign Minister Abbas Araghchi calls the US a 'significant and urgent threat' to global peace.",
+      "severity": "INFO"
+    },
+    {
       "timestamp": "28 DEC 2026 · 20:16 UTC",
       "headline": "LAS PROTESTAS EN EL MUNDO POR EL ATAQUE DE ESTADOS UNIDOS A CUBA, EN IMÁGENES",
       "detail": "La comunidad internacional se ha posicionado con manifestaciones divididas ante la operación militar lanzada por el Gobierno estadounidense en el puerto de La Habana",
-      "severity": "CRÍTICO"
-    },
-    {
-      "timestamp": "28 DEC 2026 · 18:20 UTC",
-      "headline": "DAMAGE AND DESTRUCTION AT CUBAN SITE AFTER US STRIKES",
-      "detail": "Soldiers inspect damage at a Havana military facility after US strikes hit a Cuban naval shipyard.",
       "severity": "CRÍTICO"
     },
     {
@@ -40,8 +46,8 @@
     }
   ],
   "ticker_items": [
-    "BRENT: $88.98 (+0.00%)",
-    "VIX: 15.43",
+    "BRENT: $88.28 (+0.00%)",
+    "VIX: 15.99",
     "ORMUZ: ESTRECHO OPERATIVO"
   ]
 }
