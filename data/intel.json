@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-29T11:58:32.090633+00:00",
+  "updated_at": "2026-12-29T19:45:44.616288+00:00",
   "market": {
-    "brent_usd": 88.28,
+    "brent_usd": 87.04,
     "brent_chg": 0.0
   },
   "indicators": {
-    "ormuz_flow_pct": 86.0,
-    "vix": 15.99,
+    "ormuz_flow_pct": 100.0,
+    "vix": 15.91,
     "risk_level": "MEDIO",
     "insurance_spread_pct": 1.1
   },
@@ -14,18 +14,6 @@
     "summary": "ESTRECHO OPERATIVO"
   },
   "events": [
-    {
-      "timestamp": "29 DEC 2026 · 06:37 UTC",
-      "headline": "QATARI GAS CARRIER STRUCK BY UNIDENTIFIED OBJECTS IN STRAIT OF HORMUZ",
-      "detail": "Nakilat reports no crew injuries after the Bu Samra gas carrier is hit in the Strait of Hormuz.",
-      "severity": "INFO"
-    },
-    {
-      "timestamp": "29 DEC 2026 · 05:45 UTC",
-      "headline": "IRAN WAR LIVE: ARAGHCHI CALLS US A THREAT TO GLOBAL PEACE; HORMUZ SHIPS HIT",
-      "detail": "Iran's Foreign Minister Abbas Araghchi calls the US a 'significant and urgent threat' to global peace.",
-      "severity": "INFO"
-    },
     {
       "timestamp": "28 DEC 2026 · 20:16 UTC",
       "headline": "LAS PROTESTAS EN EL MUNDO POR EL ATAQUE DE ESTADOS UNIDOS A CUBA, EN IMÁGENES",
@@ -37,17 +25,11 @@
       "headline": "ANÁLISIS DEL ARSENAL POR EL QUE ESTADOS UNIDOS HA ATACADO A CUBA: UN DRON NAVAL ",
       "detail": "Las fotografías difundidas hasta el momento por la Administración estadounidense muestran vehículos aéreos fáciles de interceptar y una pequeña flota de embarcaciones de ataque en una fase inicial de ",
       "severity": "CRÍTICO"
-    },
-    {
-      "timestamp": "28 DEC 2026 · 12:33 UTC",
-      "headline": "LOS MAPAS Y GRÁFICOS CLAVE DEL ATAQUE DE EE UU CONTRA LOS PRESUNTOS DRONES EN CU",
-      "detail": "Donald Trump ha asegurado este lunes que las fuerzas estadounidenses han bombardeado un arsenal de drones en el puerto de La Habana",
-      "severity": "CRÍTICO"
     }
   ],
   "ticker_items": [
-    "BRENT: $88.28 (+0.00%)",
-    "VIX: 15.99",
+    "BRENT: $87.04 (+0.00%)",
+    "VIX: 15.91",
     "ORMUZ: ESTRECHO OPERATIVO"
   ]
 }
