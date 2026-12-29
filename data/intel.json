@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-28T20:35:36.013982+00:00",
+  "updated_at": "2026-12-29T03:27:01.864804+00:00",
   "market": {
-    "brent_usd": 88.36,
+    "brent_usd": 88.98,
     "brent_chg": 0.0
   },
   "indicators": {
-    "ormuz_flow_pct": 43.0,
-    "vix": 15.55,
+    "ormuz_flow_pct": 56.2,
+    "vix": 15.43,
     "risk_level": "MEDIO",
     "insurance_spread_pct": 1.0
   },
   "ormuz_status": {
-    "summary": "DISRUPCIÓN SEVERA"
+    "summary": "ESTRECHO OPERATIVO"
   },
   "events": [
+    {
+      "timestamp": "28 DEC 2026 · 20:16 UTC",
+      "headline": "LAS PROTESTAS EN EL MUNDO POR EL ATAQUE DE ESTADOS UNIDOS A CUBA, EN IMÁGENES",
+      "detail": "La comunidad internacional se ha posicionado con manifestaciones divididas ante la operación militar lanzada por el Gobierno estadounidense en el puerto de La Habana",
+      "severity": "CRÍTICO"
+    },
     {
       "timestamp": "28 DEC 2026 · 18:20 UTC",
       "headline": "DAMAGE AND DESTRUCTION AT CUBAN SITE AFTER US STRIKES",
       "detail": "Soldiers inspect damage at a Havana military facility after US strikes hit a Cuban naval shipyard.",
       "severity": "CRÍTICO"
-    },
-    {
-      "timestamp": "28 DEC 2026 · 16:45 UTC",
-      "headline": "AL JAZEERA VISITS A CAFE OVERLOOKING THE BATTLE FOR HORMUZ",
-      "detail": "Al Jazeera’s Malik Traina visits a cafe where tourists are flocking for a front-row seat of the Strait of Hormuz.",
-      "severity": "INFO"
     },
     {
       "timestamp": "28 DEC 2026 · 13:42 UTC",
@@ -40,8 +40,8 @@
     }
   ],
   "ticker_items": [
-    "BRENT: $88.36 (+0.00%)",
-    "VIX: 15.55",
-    "ORMUZ: DISRUPCIÓN SEVERA"
+    "BRENT: $88.98 (+0.00%)",
+    "VIX: 15.43",
+    "ORMUZ: ESTRECHO OPERATIVO"
   ]
 }
