@@ -1,23 +1,29 @@
 {
-  "updated_at": "2026-12-29T19:45:44.616288+00:00",
+  "updated_at": "2026-12-30T01:09:13.412055+00:00",
   "market": {
-    "brent_usd": 87.04,
+    "brent_usd": 86.94,
     "brent_chg": 0.0
   },
   "indicators": {
     "ormuz_flow_pct": 100.0,
-    "vix": 15.91,
+    "vix": 15.55,
     "risk_level": "MEDIO",
-    "insurance_spread_pct": 1.1
+    "insurance_spread_pct": 1.0
   },
   "ormuz_status": {
     "summary": "ESTRECHO OPERATIVO"
   },
   "events": [
     {
-      "timestamp": "28 DEC 2026 · 20:16 UTC",
-      "headline": "LAS PROTESTAS EN EL MUNDO POR EL ATAQUE DE ESTADOS UNIDOS A CUBA, EN IMÁGENES",
-      "detail": "La comunidad internacional se ha posicionado con manifestaciones divididas ante la operación militar lanzada por el Gobierno estadounidense en el puerto de La Habana",
+      "timestamp": "29 DEC 2026 · 23:42 UTC",
+      "headline": "IRAN WARNS SEOUL OVER EXPANDING NAVAL OPERATIONS NEAR STRAIT OF HORMUZ",
+      "detail": "South Korea's parliament voted to extend its naval unit's mandate to waters south of Oman to aid ship transits.",
+      "severity": "INFO"
+    },
+    {
+      "timestamp": "29 DEC 2026 · 10:39 UTC",
+      "headline": "UNA CÁMARA DE SEGURIDAD CAPTA EL MOMENTO DE LOS ATAQUES ESTADOUNIDENSES CONTRA C",
+      "detail": "El dispositivo instalado en un gimnasio situado muy cerca del puerto de La Habana grabó el fogonazo y el sonido de las explosiones durante durante el bombardeo",
       "severity": "CRÍTICO"
     },
     {
@@ -28,8 +34,8 @@
     }
   ],
   "ticker_items": [
-    "BRENT: $87.04 (+0.00%)",
-    "VIX: 15.91",
+    "BRENT: $86.94 (+0.00%)",
+    "VIX: 15.55",
     "ORMUZ: ESTRECHO OPERATIVO"
   ]
 }
