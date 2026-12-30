@@ -1,19 +1,37 @@
 {
-  "updated_at": "2026-12-30T08:57:19.452688+00:00",
+  "updated_at": "2026-12-30T16:50:55.051204+00:00",
   "market": {
-    "brent_usd": 86.16,
+    "brent_usd": 84.88,
     "brent_chg": 0.0
   },
   "indicators": {
-    "ormuz_flow_pct": 67.9,
-    "vix": 15.8,
+    "ormuz_flow_pct": 66.4,
+    "vix": 16.26,
     "risk_level": "MEDIO",
-    "insurance_spread_pct": 1.1
+    "insurance_spread_pct": 1.2
   },
   "ormuz_status": {
     "summary": "ESTRECHO OPERATIVO"
   },
   "events": [
+    {
+      "timestamp": "30 DEC 2026 · 11:43 UTC",
+      "headline": "WHAT REASONS ARE US LEADERS GIVING FOR CUBA STRIKES? ",
+      "detail": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+      "severity": "CRÍTICO"
+    },
+    {
+      "timestamp": "30 DEC 2026 · 11:23 UTC",
+      "headline": "HOUTHIS CLAIM NEW STRIKES ON SAUDI ENERGY FACILITIES",
+      "detail": "Yemen’s Houthis have claimed new strikes on Saudi energy facilities and an airport and demanded the evacuation of seven Red Sea ports Read Full Article at RT.com",
+      "severity": "CRÍTICO"
+    },
+    {
+      "timestamp": "30 DEC 2026 · 10:49 UTC",
+      "headline": "WHY IRAN HAS WARNED SOUTH KOREA OVER NAVAL OPERATIONS NEAR HORMUZ",
+      "detail": "Iran warns that South Korea will face 'consequences' for expanding naval operations to areas nearer its shores.",
+      "severity": "INFO"
+    },
     {
       "timestamp": "30 DEC 2026 · 04:30 UTC",
       "headline": "LOS ATAQUES AÉREOS Y CON DRONES YA SUPONEN CUATRO DE CADA DIEZ EPISODIOS DE VIOL",
@@ -21,21 +39,15 @@
       "severity": "CRÍTICO"
     },
     {
-      "timestamp": "30 DEC 2026 · 02:30 UTC",
-      "headline": "YEMEN’S HOUTHIS CLAIM ATTACKS ON SAUDI ENERGY SITES, WARN RED SEA PORTS",
-      "detail": "Saudi-led coalition says it has targeted Houthi ballistic missile and drone workshops inside Yemen.",
-      "severity": "CRÍTICO"
-    },
-    {
-      "timestamp": "29 DEC 2026 · 10:39 UTC",
-      "headline": "UNA CÁMARA DE SEGURIDAD CAPTA EL MOMENTO DE LOS ATAQUES ESTADOUNIDENSES CONTRA C",
-      "detail": "El dispositivo instalado en un gimnasio situado muy cerca del puerto de La Habana grabó el fogonazo y el sonido de las explosiones durante durante el bombardeo",
+      "timestamp": "29 DEC 2026 · 19:11 UTC",
+      "headline": "INVESTIGAN 61 CUENTAS DE POLYMARKET POR APUESTAS SOSPECHOSAS ANTES DEL ATAQUE DE",
+      "detail": "La firma de análisis BetInt encuentra patrones extraños en varias decenas de cuentas creadas antes del bombardeo sobre el puerto de La Habana y cerradas poco después",
       "severity": "CRÍTICO"
     }
   ],
   "ticker_items": [
-    "BRENT: $86.16 (+0.00%)",
-    "VIX: 15.8",
+    "BRENT: $84.88 (+0.00%)",
+    "VIX: 16.26",
     "ORMUZ: ESTRECHO OPERATIVO"
   ]
 }
