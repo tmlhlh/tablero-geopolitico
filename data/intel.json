@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-30T01:09:13.412055+00:00",
+  "updated_at": "2026-12-30T08:57:19.452688+00:00",
   "market": {
-    "brent_usd": 86.94,
+    "brent_usd": 86.16,
     "brent_chg": 0.0
   },
   "indicators": {
-    "ormuz_flow_pct": 100.0,
-    "vix": 15.55,
+    "ormuz_flow_pct": 67.9,
+    "vix": 15.8,
     "risk_level": "MEDIO",
-    "insurance_spread_pct": 1.0
+    "insurance_spread_pct": 1.1
   },
   "ormuz_status": {
     "summary": "ESTRECHO OPERATIVO"
   },
   "events": [
     {
-      "timestamp": "29 DEC 2026 · 23:42 UTC",
-      "headline": "IRAN WARNS SEOUL OVER EXPANDING NAVAL OPERATIONS NEAR STRAIT OF HORMUZ",
-      "detail": "South Korea's parliament voted to extend its naval unit's mandate to waters south of Oman to aid ship transits.",
-      "severity": "INFO"
+      "timestamp": "30 DEC 2026 · 04:30 UTC",
+      "headline": "LOS ATAQUES AÉREOS Y CON DRONES YA SUPONEN CUATRO DE CADA DIEZ EPISODIOS DE VIOL",
+      "detail": "De Ucrania al Golfo y de Sudán a Colombia, el Índice de Conflictos de Acled retrata un año con un 16% más de violencia, en el que los ataques se dirigen cada vez más contra la red eléctrica, los aerop",
+      "severity": "CRÍTICO"
+    },
+    {
+      "timestamp": "30 DEC 2026 · 02:30 UTC",
+      "headline": "YEMEN’S HOUTHIS CLAIM ATTACKS ON SAUDI ENERGY SITES, WARN RED SEA PORTS",
+      "detail": "Saudi-led coalition says it has targeted Houthi ballistic missile and drone workshops inside Yemen.",
+      "severity": "CRÍTICO"
     },
     {
       "timestamp": "29 DEC 2026 · 10:39 UTC",
       "headline": "UNA CÁMARA DE SEGURIDAD CAPTA EL MOMENTO DE LOS ATAQUES ESTADOUNIDENSES CONTRA C",
       "detail": "El dispositivo instalado en un gimnasio situado muy cerca del puerto de La Habana grabó el fogonazo y el sonido de las explosiones durante durante el bombardeo",
       "severity": "CRÍTICO"
-    },
-    {
-      "timestamp": "28 DEC 2026 · 13:42 UTC",
-      "headline": "ANÁLISIS DEL ARSENAL POR EL QUE ESTADOS UNIDOS HA ATACADO A CUBA: UN DRON NAVAL ",
-      "detail": "Las fotografías difundidas hasta el momento por la Administración estadounidense muestran vehículos aéreos fáciles de interceptar y una pequeña flota de embarcaciones de ataque en una fase inicial de ",
-      "severity": "CRÍTICO"
     }
   ],
   "ticker_items": [
-    "BRENT: $86.94 (+0.00%)",
-    "VIX: 15.55",
+    "BRENT: $86.16 (+0.00%)",
+    "VIX: 15.8",
     "ORMUZ: ESTRECHO OPERATIVO"
   ]
 }
