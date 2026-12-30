@@ -1,19 +1,25 @@
 {
-  "updated_at": "2026-12-30T16:50:55.051204+00:00",
+  "updated_at": "2026-12-30T22:39:25.341761+00:00",
   "market": {
-    "brent_usd": 84.88,
+    "brent_usd": 85.44,
     "brent_chg": 0.0
   },
   "indicators": {
-    "ormuz_flow_pct": 66.4,
-    "vix": 16.26,
+    "ormuz_flow_pct": 46.1,
+    "vix": 16.82,
     "risk_level": "MEDIO",
-    "insurance_spread_pct": 1.2
+    "insurance_spread_pct": 1.4
   },
   "ormuz_status": {
-    "summary": "ESTRECHO OPERATIVO"
+    "summary": "DISRUPCIÓN SEVERA"
   },
   "events": [
+    {
+      "timestamp": "30 DEC 2026 · 19:59 UTC",
+      "headline": "WATCH: ON THE GROUND IN CUBA AFTER US STRIKES",
+      "detail": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
+      "severity": "CRÍTICO"
+    },
     {
       "timestamp": "30 DEC 2026 · 11:43 UTC",
       "headline": "WHAT REASONS ARE US LEADERS GIVING FOR CUBA STRIKES? ",
@@ -25,12 +31,6 @@
       "headline": "HOUTHIS CLAIM NEW STRIKES ON SAUDI ENERGY FACILITIES",
       "detail": "Yemen’s Houthis have claimed new strikes on Saudi energy facilities and an airport and demanded the evacuation of seven Red Sea ports Read Full Article at RT.com",
       "severity": "CRÍTICO"
-    },
-    {
-      "timestamp": "30 DEC 2026 · 10:49 UTC",
-      "headline": "WHY IRAN HAS WARNED SOUTH KOREA OVER NAVAL OPERATIONS NEAR HORMUZ",
-      "detail": "Iran warns that South Korea will face 'consequences' for expanding naval operations to areas nearer its shores.",
-      "severity": "INFO"
     },
     {
       "timestamp": "30 DEC 2026 · 04:30 UTC",
@@ -46,8 +46,8 @@
     }
   ],
   "ticker_items": [
-    "BRENT: $84.88 (+0.00%)",
-    "VIX: 16.26",
-    "ORMUZ: ESTRECHO OPERATIVO"
+    "BRENT: $85.44 (+0.00%)",
+    "VIX: 16.82",
+    "ORMUZ: DISRUPCIÓN SEVERA"
   ]
 }
