@@ -1,19 +1,31 @@
 {
-  "updated_at": "2026-12-30T22:39:25.341761+00:00",
+  "updated_at": "2026-12-31T03:22:58.725256+00:00",
   "market": {
-    "brent_usd": 85.44,
+    "brent_usd": 86.97,
     "brent_chg": 0.0
   },
   "indicators": {
-    "ormuz_flow_pct": 46.1,
+    "ormuz_flow_pct": 8.5,
     "vix": 16.82,
-    "risk_level": "MEDIO",
+    "risk_level": "CRÍTICO",
     "insurance_spread_pct": 1.4
   },
   "ormuz_status": {
-    "summary": "DISRUPCIÓN SEVERA"
+    "summary": "CIERRE FACTICIO: Flujo al 8.5%"
   },
   "events": [
+    {
+      "timestamp": "31 DEC 2026 · 01:31 UTC",
+      "headline": "TRUMP CONSIDERS NEW ‘MAJOR ATTACK’ ON IRAN – MEDIA",
+      "detail": "The Israeli military is reportedly on high alert as fighting around the Strait of Hormuz reaches its highest intensity in months Read Full Article at RT.com",
+      "severity": "CRÍTICO"
+    },
+    {
+      "timestamp": "31 DEC 2026 · 00:00 UTC",
+      "headline": "IRAN WAR LIVE: MORE TANKERS CATCH FIRE AFTER HITTING STRAIT OF HORMUZ MINES",
+      "detail": "More tankers catch fire after hitting mines in the Strait of Hormuz as Trump prepares to meet his team on Iran combat.",
+      "severity": "CRÍTICO"
+    },
     {
       "timestamp": "30 DEC 2026 · 19:59 UTC",
       "headline": "WATCH: ON THE GROUND IN CUBA AFTER US STRIKES",
@@ -37,17 +49,11 @@
       "headline": "LOS ATAQUES AÉREOS Y CON DRONES YA SUPONEN CUATRO DE CADA DIEZ EPISODIOS DE VIOL",
       "detail": "De Ucrania al Golfo y de Sudán a Colombia, el Índice de Conflictos de Acled retrata un año con un 16% más de violencia, en el que los ataques se dirigen cada vez más contra la red eléctrica, los aerop",
       "severity": "CRÍTICO"
-    },
-    {
-      "timestamp": "29 DEC 2026 · 19:11 UTC",
-      "headline": "INVESTIGAN 61 CUENTAS DE POLYMARKET POR APUESTAS SOSPECHOSAS ANTES DEL ATAQUE DE",
-      "detail": "La firma de análisis BetInt encuentra patrones extraños en varias decenas de cuentas creadas antes del bombardeo sobre el puerto de La Habana y cerradas poco después",
-      "severity": "CRÍTICO"
     }
   ],
   "ticker_items": [
-    "BRENT: $85.44 (+0.00%)",
+    "BRENT: $86.97 (+0.00%)",
     "VIX: 16.82",
-    "ORMUZ: DISRUPCIÓN SEVERA"
+    "ORMUZ: CIERRE FACTICIO: Flujo al 8.5%"
   ]
 }
