@@ -1,29 +1,23 @@
 {
-  "updated_at": "2026-12-31T03:22:58.725256+00:00",
+  "updated_at": "2026-12-31T11:53:44.874634+00:00",
   "market": {
-    "brent_usd": 86.97,
+    "brent_usd": 89.42,
     "brent_chg": 0.0
   },
   "indicators": {
-    "ormuz_flow_pct": 8.5,
-    "vix": 16.82,
-    "risk_level": "CRÍTICO",
-    "insurance_spread_pct": 1.4
+    "ormuz_flow_pct": 50.5,
+    "vix": 17.78,
+    "risk_level": "MEDIO",
+    "insurance_spread_pct": 1.8
   },
   "ormuz_status": {
-    "summary": "CIERRE FACTICIO: Flujo al 8.5%"
+    "summary": "ESTRECHO OPERATIVO"
   },
   "events": [
     {
       "timestamp": "31 DEC 2026 · 01:31 UTC",
-      "headline": "TRUMP CONSIDERS NEW ‘MAJOR ATTACK’ ON IRAN – MEDIA",
+      "headline": "TRUMP CONSIDERING ‘MAJOR’ NEW ATTACK ON IRAN – MEDIA",
       "detail": "The Israeli military is reportedly on high alert as fighting around the Strait of Hormuz reaches its highest intensity in months Read Full Article at RT.com",
-      "severity": "CRÍTICO"
-    },
-    {
-      "timestamp": "31 DEC 2026 · 00:00 UTC",
-      "headline": "IRAN WAR LIVE: MORE TANKERS CATCH FIRE AFTER HITTING STRAIT OF HORMUZ MINES",
-      "detail": "More tankers catch fire after hitting mines in the Strait of Hormuz as Trump prepares to meet his team on Iran combat.",
       "severity": "CRÍTICO"
     },
     {
@@ -43,17 +37,11 @@
       "headline": "HOUTHIS CLAIM NEW STRIKES ON SAUDI ENERGY FACILITIES",
       "detail": "Yemen’s Houthis have claimed new strikes on Saudi energy facilities and an airport and demanded the evacuation of seven Red Sea ports Read Full Article at RT.com",
       "severity": "CRÍTICO"
-    },
-    {
-      "timestamp": "30 DEC 2026 · 04:30 UTC",
-      "headline": "LOS ATAQUES AÉREOS Y CON DRONES YA SUPONEN CUATRO DE CADA DIEZ EPISODIOS DE VIOL",
-      "detail": "De Ucrania al Golfo y de Sudán a Colombia, el Índice de Conflictos de Acled retrata un año con un 16% más de violencia, en el que los ataques se dirigen cada vez más contra la red eléctrica, los aerop",
-      "severity": "CRÍTICO"
     }
   ],
   "ticker_items": [
-    "BRENT: $86.97 (+0.00%)",
-    "VIX: 16.82",
-    "ORMUZ: CIERRE FACTICIO: Flujo al 8.5%"
+    "BRENT: $89.42 (+0.00%)",
+    "VIX: 17.78",
+    "ORMUZ: ESTRECHO OPERATIVO"
   ]
 }
