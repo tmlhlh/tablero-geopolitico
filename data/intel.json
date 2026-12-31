@@ -1,19 +1,25 @@
 {
-  "updated_at": "2026-12-31T11:53:44.874634+00:00",
+  "updated_at": "2026-12-31T19:27:57.438350+00:00",
   "market": {
-    "brent_usd": 89.42,
+    "brent_usd": 90.25,
     "brent_chg": 0.0
   },
   "indicators": {
-    "ormuz_flow_pct": 50.5,
-    "vix": 17.78,
-    "risk_level": "MEDIO",
-    "insurance_spread_pct": 1.8
+    "ormuz_flow_pct": 37.6,
+    "vix": 18.42,
+    "risk_level": "ALTO",
+    "insurance_spread_pct": 2.0
   },
   "ormuz_status": {
-    "summary": "ESTRECHO OPERATIVO"
+    "summary": "DISRUPCIÓN SEVERA"
   },
   "events": [
+    {
+      "timestamp": "31 DEC 2026 · 18:16 UTC",
+      "headline": "CUBA DEPLOYS MILITARY VEHICLE IN HAVANA AFTER US STRIKE",
+      "detail": "Cuban soldiers and an armoured vehicle were seen in Havana’s Revolution Square after a US strike on a naval shipyard.",
+      "severity": "CRÍTICO"
+    },
     {
       "timestamp": "31 DEC 2026 · 01:31 UTC",
       "headline": "TRUMP CONSIDERING ‘MAJOR’ NEW ATTACK ON IRAN – MEDIA",
@@ -40,8 +46,8 @@
     }
   ],
   "ticker_items": [
-    "BRENT: $89.42 (+0.00%)",
-    "VIX: 17.78",
-    "ORMUZ: ESTRECHO OPERATIVO"
+    "BRENT: $90.25 (+0.00%)",
+    "VIX: 18.42",
+    "ORMUZ: DISRUPCIÓN SEVERA"
   ]
 }
