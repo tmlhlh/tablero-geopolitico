@@ -1,25 +1,19 @@
 {
-  "updated_at": "2027-01-01T01:09:48.358683+00:00",
+  "updated_at": "2027-01-01T09:14:49.163532+00:00",
   "market": {
     "brent_usd": 90.26,
     "brent_chg": 0.0
   },
   "indicators": {
-    "ormuz_flow_pct": 49.4,
+    "ormuz_flow_pct": 81.2,
     "vix": 17.69,
     "risk_level": "MEDIO",
     "insurance_spread_pct": 1.7
   },
   "ormuz_status": {
-    "summary": "DISRUPCIÓN SEVERA"
+    "summary": "ESTRECHO OPERATIVO"
   },
   "events": [
-    {
-      "timestamp": "31 DEC 2026 · 18:16 UTC",
-      "headline": "CUBA DEPLOYS MILITARY VEHICLE IN HAVANA AFTER US STRIKE",
-      "detail": "Cuban soldiers and an armoured vehicle were seen in Havana’s Revolution Square after a US strike on a naval shipyard.",
-      "severity": "CRÍTICO"
-    },
     {
       "timestamp": "31 DEC 2026 · 01:31 UTC",
       "headline": "TRUMP CONSIDERING ‘MAJOR’ NEW ATTACK ON IRAN – MEDIA",
@@ -33,12 +27,6 @@
       "severity": "CRÍTICO"
     },
     {
-      "timestamp": "30 DEC 2026 · 11:43 UTC",
-      "headline": "WHAT REASONS ARE US LEADERS GIVING FOR CUBA STRIKES? ",
-      "detail": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-      "severity": "CRÍTICO"
-    },
-    {
       "timestamp": "30 DEC 2026 · 11:23 UTC",
       "headline": "HOUTHIS CLAIM NEW STRIKES ON SAUDI ENERGY FACILITIES",
       "detail": "Yemen’s Houthis have claimed new strikes on Saudi energy facilities and an airport and demanded the evacuation of seven Red Sea ports Read Full Article at RT.com",
@@ -48,6 +36,6 @@
   "ticker_items": [
     "BRENT: $90.26 (+0.00%)",
     "VIX: 17.69",
-    "ORMUZ: DISRUPCIÓN SEVERA"
+    "ORMUZ: ESTRECHO OPERATIVO"
   ]
 }
