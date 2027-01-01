@@ -1,11 +1,11 @@
 {
-  "updated_at": "2027-01-01T17:54:53.800271+00:00",
+  "updated_at": "2027-01-01T23:12:42.858849+00:00",
   "market": {
     "brent_usd": 90.26,
     "brent_chg": 0.0
   },
   "indicators": {
-    "ormuz_flow_pct": 87.9,
+    "ormuz_flow_pct": 90.8,
     "vix": 17.69,
     "risk_level": "MEDIO",
     "insurance_spread_pct": 1.7
@@ -14,6 +14,18 @@
     "summary": "ESTRECHO OPERATIVO"
   },
   "events": [
+    {
+      "timestamp": "01 JAN 2027 · 18:18 UTC",
+      "headline": "CUBA SAYS DRONES TARGETED IN US STRIKES WERE FOR 'DEFENSIVE' USE",
+      "detail": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+      "severity": "CRÍTICO"
+    },
+    {
+      "timestamp": "01 JAN 2027 · 17:12 UTC",
+      "headline": "INSIDE HAVANA SHIPYARD TARGETED BY US STRIKES",
+      "detail": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+      "severity": "CRÍTICO"
+    },
     {
       "timestamp": "31 DEC 2026 · 01:31 UTC",
       "headline": "TRUMP CONSIDERING ‘MAJOR’ NEW ATTACK ON IRAN – MEDIA",
