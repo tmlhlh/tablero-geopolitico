@@ -1,11 +1,11 @@
 {
-  "updated_at": "2027-01-02T04:42:47.301703+00:00",
+  "updated_at": "2027-01-02T11:56:11.149577+00:00",
   "market": {
     "brent_usd": 90.26,
     "brent_chg": 0.0
   },
   "indicators": {
-    "ormuz_flow_pct": 93.2,
+    "ormuz_flow_pct": 95.4,
     "vix": 17.69,
     "risk_level": "MEDIO",
     "insurance_spread_pct": 1.7
@@ -14,6 +14,30 @@
     "summary": "ESTRECHO OPERATIVO"
   },
   "events": [
+    {
+      "timestamp": "02 JAN 2027 · 11:15 UTC",
+      "headline": "HOW FRESH ATTACKS ON IRAN BY US AND ISRAEL HAVE UNFOLDED",
+      "detail": "The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile t",
+      "severity": "CRÍTICO"
+    },
+    {
+      "timestamp": "02 JAN 2027 · 10:43 UTC",
+      "headline": "NEW WAVE OF US-IRAN STRIKES DISRUPTS AIR TRAVEL ACROSS MIDDLE EAST",
+      "detail": "Gulf and global airlines have delayed and cancelled flights to, from and within the region.",
+      "severity": "CRÍTICO"
+    },
+    {
+      "timestamp": "02 JAN 2027 · 08:48 UTC",
+      "headline": "THREE REASONS THE US USED THE ‘MOTHER OF ALL BOMBS’ ON IRAN",
+      "detail": "The US used its largest non-nuclear bomb against an Iranian island in the Strait of Hormuz.",
+      "severity": "INFO"
+    },
+    {
+      "timestamp": "02 JAN 2027 · 08:42 UTC",
+      "headline": "ALERTS ISSUED AS IRAN ATTACKS GULF NATIONS IN RESPONSE TO US-ISRAEL STRIKES",
+      "detail": "Iran's IRGC says it has targeted US bases and a radar site in four Gulf countries.",
+      "severity": "CRÍTICO"
+    },
     {
       "timestamp": "01 JAN 2027 · 18:18 UTC",
       "headline": "CUBA SAYS DRONES TARGETED IN US STRIKES WERE FOR 'DEFENSIVE' USE",
@@ -24,24 +48,6 @@
       "timestamp": "01 JAN 2027 · 17:12 UTC",
       "headline": "INSIDE HAVANA SHIPYARD TARGETED BY US STRIKES",
       "detail": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
-      "severity": "CRÍTICO"
-    },
-    {
-      "timestamp": "31 DEC 2026 · 01:31 UTC",
-      "headline": "TRUMP CONSIDERING ‘MAJOR’ NEW ATTACK ON IRAN – MEDIA",
-      "detail": "The Israeli military is reportedly on high alert as fighting around the Strait of Hormuz reaches its highest intensity in months Read Full Article at RT.com",
-      "severity": "CRÍTICO"
-    },
-    {
-      "timestamp": "30 DEC 2026 · 19:59 UTC",
-      "headline": "WATCH: ON THE GROUND IN CUBA AFTER US STRIKES",
-      "detail": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
-      "severity": "CRÍTICO"
-    },
-    {
-      "timestamp": "30 DEC 2026 · 11:23 UTC",
-      "headline": "HOUTHIS CLAIM NEW STRIKES ON SAUDI ENERGY FACILITIES",
-      "detail": "Yemen’s Houthis have claimed new strikes on Saudi energy facilities and an airport and demanded the evacuation of seven Red Sea ports Read Full Article at RT.com",
       "severity": "CRÍTICO"
     }
   ],
